@@ -1,0 +1,3933 @@
+{
+  "project_name": "cookbook",
+  "root_path": "/home/jrad/RustroverProjects/redoxos/cookbook",
+  "files": {
+    "pkgar/pkgar/src/package/mod.rs": {
+      "relative_path": "pkgar/pkgar/src/package/mod.rs",
+      "language": "rust",
+      "size_bytes": 67,
+      "line_count": 5,
+      "content_hash": "26fb6c771f15da98438feff93250c0c4383869fced4a7426ebcdc4fd1a1097e1",
+      "symbols": [
+        {
+          "name": "file",
+          "qualified_name": "file",
+          "kind": "module",
+          "start_line": 4,
+          "end_line": 4,
+          "signature": "mod file;"
+        },
+        {
+          "name": "head",
+          "qualified_name": "head",
+          "kind": "module",
+          "start_line": 5,
+          "end_line": 5,
+          "signature": "mod head;"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.060588329Z"
+    },
+    "src/cook.rs": {
+      "relative_path": "src/cook.rs",
+      "language": "rust",
+      "size_bytes": 140,
+      "line_count": 8,
+      "content_hash": "16da72ca149e01bd9d55a141e3be22017ee034f93f15d463ce7e7dccd756b3ba",
+      "symbols": [
+        {
+          "name": "cook_build",
+          "qualified_name": "cook_build",
+          "kind": "module",
+          "start_line": 2,
+          "end_line": 2,
+          "signature": "pub mod cook_build;"
+        },
+        {
+          "name": "fetch",
+          "qualified_name": "fetch",
+          "kind": "module",
+          "start_line": 3,
+          "end_line": 3,
+          "signature": "pub mod fetch;"
+        },
+        {
+          "name": "fs",
+          "qualified_name": "fs",
+          "kind": "module",
+          "start_line": 4,
+          "end_line": 4,
+          "signature": "pub mod fs;"
+        },
+        {
+          "name": "package",
+          "qualified_name": "package",
+          "kind": "module",
+          "start_line": 5,
+          "end_line": 5,
+          "signature": "pub mod package;"
+        },
+        {
+          "name": "pty",
+          "qualified_name": "pty",
+          "kind": "module",
+          "start_line": 6,
+          "end_line": 6,
+          "signature": "pub mod pty;"
+        },
+        {
+          "name": "script",
+          "qualified_name": "script",
+          "kind": "module",
+          "start_line": 7,
+          "end_line": 7,
+          "signature": "pub mod script;"
+        },
+        {
+          "name": "tree",
+          "qualified_name": "tree",
+          "kind": "module",
+          "start_line": 8,
+          "end_line": 8,
+          "signature": "pub mod tree;"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.036849309Z"
+    },
+    "pkgar/pkgar/src/package/head.rs": {
+      "relative_path": "pkgar/pkgar/src/package/head.rs",
+      "language": "rust",
+      "size_bytes": 3070,
+      "line_count": 113,
+      "content_hash": "eb83e30b17a7530408bead8ec2ec2d53df54ceb5c5072f1d46b51071418a2e5c",
+      "symbols": [
+        {
+          "name": "PackageHead",
+          "qualified_name": "PackageHead",
+          "kind": "struct",
+          "start_line": 14,
+          "end_line": 20,
+          "signature": "pub struct PackageHead {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl PackageHead::new",
+          "kind": "method",
+          "start_line": 23,
+          "end_line": 51,
+          "signature": "pub fn new("
+        },
+        {
+          "name": "Err",
+          "qualified_name": "impl PackageSrc for PackageHead::Err",
+          "kind": "type",
+          "start_line": 55,
+          "end_line": 55,
+          "signature": "type Err = Error;"
+        },
+        {
+          "name": "header",
+          "qualified_name": "impl PackageSrc for PackageHead::header",
+          "kind": "method",
+          "start_line": 57,
+          "end_line": 59,
+          "signature": "fn header(&self) -> Header {"
+        },
+        {
+          "name": "read_at",
+          "qualified_name": "impl PackageSrc for PackageHead::read_at",
+          "kind": "method",
+          "start_line": 61,
+          "end_line": 69,
+          "signature": "fn read_at(&mut self, offset: u64, buf: &mut [u8]) -> Result<usize, Self::Err> {"
+        },
+        {
+          "name": "read_entry",
+          "qualified_name": "impl PackageSrc for PackageHead::read_entry",
+          "kind": "method",
+          "start_line": 72,
+          "end_line": 112,
+          "signature": "fn read_entry("
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.060927898Z"
+    },
+    ".gitlab-ci.yml": {
+      "relative_path": ".gitlab-ci.yml",
+      "language": "yaml",
+      "size_bytes": 488,
+      "line_count": 26,
+      "content_hash": "b1e256221cf43c641e40441d7fffc3c81631ba2895ebd017677f4470d1c44d49",
+      "symbols": [
+        {
+          "name": "image",
+          "qualified_name": "image",
+          "kind": "field",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "image: \"rust:latest\""
+        },
+        {
+          "name": "stages",
+          "qualified_name": "stages",
+          "kind": "field",
+          "start_line": 3,
+          "end_line": 5,
+          "signature": "stages: - lint"
+        },
+        {
+          "name": "variables",
+          "qualified_name": "variables",
+          "kind": "field",
+          "start_line": 7,
+          "end_line": 8,
+          "signature": "variables: GIT_SUBMODULE_STRATEGY: \"recursive\""
+        },
+        {
+          "name": "GIT_SUBMODULE_STRATEGY",
+          "qualified_name": "variables.GIT_SUBMODULE_STRATEGY",
+          "kind": "field",
+          "start_line": 8,
+          "end_line": 8,
+          "signature": "GIT_SUBMODULE_STRATEGY: \"recursive\""
+        },
+        {
+          "name": "workflow",
+          "qualified_name": "workflow",
+          "kind": "field",
+          "start_line": 10,
+          "end_line": 13,
+          "signature": "workflow: rules:"
+        },
+        {
+          "name": "rules",
+          "qualified_name": "workflow.rules",
+          "kind": "field",
+          "start_line": 11,
+          "end_line": 13,
+          "signature": "rules: - if: '$CI_COMMIT_BRANCH == \"master\"'"
+        },
+        {
+          "name": "if",
+          "qualified_name": "workflow.rules.if",
+          "kind": "field",
+          "start_line": 12,
+          "end_line": 12,
+          "signature": "if: '$CI_COMMIT_BRANCH == \"master\"'"
+        },
+        {
+          "name": "if",
+          "qualified_name": "workflow.rules.if",
+          "kind": "field",
+          "start_line": 13,
+          "end_line": 13,
+          "signature": "if: '$CI_MERGE_REQUEST_TARGET_BRANCH_NAME == \"master\"'"
+        },
+        {
+          "name": "fmt",
+          "qualified_name": "fmt",
+          "kind": "field",
+          "start_line": 15,
+          "end_line": 19,
+          "signature": "fmt: stage: lint"
+        },
+        {
+          "name": "stage",
+          "qualified_name": "fmt.stage",
+          "kind": "field",
+          "start_line": 16,
+          "end_line": 16,
+          "signature": "stage: lint"
+        },
+        {
+          "name": "script",
+          "qualified_name": "fmt.script",
+          "kind": "field",
+          "start_line": 17,
+          "end_line": 19,
+          "signature": "script: - rustup component add rustfmt"
+        },
+        {
+          "name": "cargo-test",
+          "qualified_name": "cargo-test",
+          "kind": "field",
+          "start_line": 21,
+          "end_line": 27,
+          "signature": "cargo-test: stage: test"
+        },
+        {
+          "name": "stage",
+          "qualified_name": "cargo-test.stage",
+          "kind": "field",
+          "start_line": 22,
+          "end_line": 22,
+          "signature": "stage: test"
+        },
+        {
+          "name": "script",
+          "qualified_name": "cargo-test.script",
+          "kind": "field",
+          "start_line": 23,
+          "end_line": 27,
+          "signature": "script: - apt update && apt install -y fuse3 libfuse3-dev"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.054876194Z"
+    },
+    "pkgar/pkgar/src/bin.rs": {
+      "relative_path": "pkgar/pkgar/src/bin.rs",
+      "language": "rust",
+      "size_bytes": 12749,
+      "line_count": 399,
+      "content_hash": "0b7dc5f46dc1e775df1816bba235aeda91e5b4bc53ae7f15dfb8a0be7c8eaccf",
+      "symbols": [
+        {
+          "name": "folder_entries",
+          "qualified_name": "folder_entries",
+          "kind": "function",
+          "start_line": 18,
+          "end_line": 84,
+          "signature": "fn folder_entries<P, Q>(base: P, path: Q, entries: &mut Vec<Entry>) -> io::Result<()>"
+        },
+        {
+          "name": "create",
+          "qualified_name": "create",
+          "kind": "function",
+          "start_line": 86,
+          "end_line": 269,
+          "signature": "pub fn create("
+        },
+        {
+          "name": "extract",
+          "qualified_name": "extract",
+          "kind": "function",
+          "start_line": 271,
+          "end_line": 283,
+          "signature": "pub fn extract("
+        },
+        {
+          "name": "remove",
+          "qualified_name": "remove",
+          "kind": "function",
+          "start_line": 285,
+          "end_line": 297,
+          "signature": "pub fn remove("
+        },
+        {
+          "name": "list",
+          "qualified_name": "list",
+          "kind": "function",
+          "start_line": 299,
+          "end_line": 309,
+          "signature": "pub fn list(pkey_path: impl AsRef<Path>, archive_path: impl AsRef<Path>) -> Result<(), Error> {"
+        },
+        {
+          "name": "split",
+          "qualified_name": "split",
+          "kind": "function",
+          "start_line": 311,
+          "end_line": 370,
+          "signature": "pub fn split("
+        },
+        {
+          "name": "verify",
+          "qualified_name": "verify",
+          "kind": "function",
+          "start_line": 372,
+          "end_line": 399,
+          "signature": "pub fn verify("
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.062414407Z"
+    },
+    "pkgar/pkgar-core/src/error.rs": {
+      "relative_path": "pkgar/pkgar-core/src/error.rs",
+      "language": "rust",
+      "size_bytes": 1717,
+      "line_count": 64,
+      "content_hash": "26b8503951795df3b0199b573205a5ead5923261fd25772ec57425cd0e15ebe4",
+      "symbols": [
+        {
+          "name": "Error",
+          "qualified_name": "Error",
+          "kind": "enum",
+          "start_line": 7,
+          "end_line": 16,
+          "signature": "pub enum Error {"
+        },
+        {
+          "name": "fmt",
+          "qualified_name": "impl Display for Error::fmt",
+          "kind": "method",
+          "start_line": 19,
+          "end_line": 33,
+          "signature": "fn fmt(&self, f: &mut Formatter) -> Result {"
+        },
+        {
+          "name": "source",
+          "qualified_name": "impl error::Error for Error::source",
+          "kind": "method",
+          "start_line": 37,
+          "end_line": 45,
+          "signature": "fn source(&self) -> Option<&(dyn error::Error + 'static)> {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<dryoc::Error> for Error::from",
+          "kind": "method",
+          "start_line": 49,
+          "end_line": 51,
+          "signature": "fn from(err: dryoc::Error) -> Error {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<core::num::TryFromIntError> for Error::from",
+          "kind": "method",
+          "start_line": 55,
+          "end_line": 57,
+          "signature": "fn from(err: core::num::TryFromIntError) -> Error {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<bytemuck::PodCastError> for Error::from",
+          "kind": "method",
+          "start_line": 61,
+          "end_line": 63,
+          "signature": "fn from(err: bytemuck::PodCastError) -> Self {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.058847736Z"
+    },
+    "src/cook/script.rs": {
+      "relative_path": "src/cook/script.rs",
+      "language": "rust",
+      "size_bytes": 13134,
+      "line_count": 422,
+      "content_hash": "f91db5f767e436c93e60b1c7c63d6a0f9b428773d9638c1789e86e78ee34e911",
+      "symbols": [
+        {
+          "name": "SHARED_PRESCRIPT",
+          "qualified_name": "SHARED_PRESCRIPT",
+          "kind": "static",
+          "start_line": 1,
+          "end_line": 83,
+          "signature": "pub(crate) static SHARED_PRESCRIPT: &str = r#\""
+        },
+        {
+          "name": "BUILD_PRESCRIPT",
+          "qualified_name": "BUILD_PRESCRIPT",
+          "kind": "static",
+          "start_line": 85,
+          "end_line": 355,
+          "signature": "pub(crate) static BUILD_PRESCRIPT: &str = r#\""
+        },
+        {
+          "name": "BUILD_POSTSCRIPT",
+          "qualified_name": "BUILD_POSTSCRIPT",
+          "kind": "static",
+          "start_line": 357,
+          "end_line": 394,
+          "signature": "pub(crate) static BUILD_POSTSCRIPT: &str = r#\""
+        },
+        {
+          "name": "GIT_RESET_BRANCH",
+          "qualified_name": "GIT_RESET_BRANCH",
+          "kind": "static",
+          "start_line": 396,
+          "end_line": 406,
+          "signature": "pub(crate) static GIT_RESET_BRANCH: &str = r#\""
+        },
+        {
+          "name": "KILL_ALL_PID",
+          "qualified_name": "KILL_ALL_PID",
+          "kind": "static",
+          "start_line": 408,
+          "end_line": 422,
+          "signature": "pub static KILL_ALL_PID: &str = r#\""
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.044398208Z"
+    },
+    "src/cook/tree.rs": {
+      "relative_path": "src/cook/tree.rs",
+      "language": "rust",
+      "size_bytes": 4030,
+      "line_count": 137,
+      "content_hash": "3d86e2bd064c3017da53bb81d44fb0f09fc9ced1c605166d2e71a584a3ce1cbf",
+      "symbols": [
+        {
+          "name": "WalkTreeEntry",
+          "qualified_name": "WalkTreeEntry",
+          "kind": "enum",
+          "start_line": 12,
+          "end_line": 17,
+          "signature": "pub enum WalkTreeEntry<'a> {"
+        },
+        {
+          "name": "display_tree_entry",
+          "qualified_name": "display_tree_entry",
+          "kind": "function",
+          "start_line": 19,
+          "end_line": 36,
+          "signature": "pub fn display_tree_entry("
+        },
+        {
+          "name": "walk_tree_entry",
+          "qualified_name": "walk_tree_entry",
+          "kind": "function",
+          "start_line": 38,
+          "end_line": 110,
+          "signature": "pub fn walk_tree_entry("
+        },
+        {
+          "name": "display_pkg_fn",
+          "qualified_name": "display_pkg_fn",
+          "kind": "function",
+          "start_line": 112,
+          "end_line": 127,
+          "signature": "pub fn display_pkg_fn("
+        },
+        {
+          "name": "format_size",
+          "qualified_name": "format_size",
+          "kind": "function",
+          "start_line": 129,
+          "end_line": 137,
+          "signature": "pub fn format_size(bytes: u64) -> String {"
+        },
+        {
+          "name": "UNITS",
+          "qualified_name": "UNITS",
+          "kind": "constant",
+          "start_line": 133,
+          "end_line": 133,
+          "signature": "const UNITS: [&str; 5] = [\"B\", \"KiB\", \"MiB\", \"GiB\", \"TiB\"];"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.042252744Z"
+    },
+    "src/bin/find_recipe.rs": {
+      "relative_path": "src/bin/find_recipe.rs",
+      "language": "rust",
+      "size_bytes": 507,
+      "line_count": 25,
+      "content_hash": "35609afa1ac551faa627acd62637f77c9418c6d8be3107224f212d61e7bf3501",
+      "symbols": [
+        {
+          "name": "usage",
+          "qualified_name": "usage",
+          "kind": "function",
+          "start_line": 6,
+          "end_line": 8,
+          "signature": "fn usage() {"
+        },
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 9,
+          "end_line": 25,
+          "signature": "fn main() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.052620310Z"
+    },
+    "src/config.rs": {
+      "relative_path": "src/config.rs",
+      "language": "rust",
+      "size_bytes": 7867,
+      "line_count": 243,
+      "content_hash": "e248c30c2d514647f1cf479e255568332a542a00b5727d163264eac3fcb25be1",
+      "symbols": [
+        {
+          "name": "CookConfigOpt",
+          "qualified_name": "CookConfigOpt",
+          "kind": "struct",
+          "start_line": 7,
+          "end_line": 26,
+          "signature": "pub struct CookConfigOpt {"
+        },
+        {
+          "name": "CookConfig",
+          "qualified_name": "CookConfig",
+          "kind": "struct",
+          "start_line": 29,
+          "end_line": 38,
+          "signature": "pub struct CookConfig {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<CookConfigOpt> for CookConfig::from",
+          "kind": "method",
+          "start_line": 41,
+          "end_line": 52,
+          "signature": "fn from(value: CookConfigOpt) -> Self {"
+        },
+        {
+          "name": "CookbookConfig",
+          "qualified_name": "CookbookConfig",
+          "kind": "struct",
+          "start_line": 57,
+          "end_line": 63,
+          "signature": "pub struct CookbookConfig {"
+        },
+        {
+          "name": "CONFIG",
+          "qualified_name": "CONFIG",
+          "kind": "static",
+          "start_line": 65,
+          "end_line": 65,
+          "signature": "static CONFIG: OnceLock<CookbookConfig> = OnceLock::new();"
+        },
+        {
+          "name": "init_config",
+          "qualified_name": "init_config",
+          "kind": "function",
+          "start_line": 67,
+          "end_line": 127,
+          "signature": "pub fn init_config() {"
+        },
+        {
+          "name": "extract_env",
+          "qualified_name": "extract_env",
+          "kind": "function",
+          "start_line": 129,
+          "end_line": 135,
+          "signature": "fn extract_env<T: FromStr>(key: &str, default: T) -> T {"
+        },
+        {
+          "name": "get_config",
+          "qualified_name": "get_config",
+          "kind": "function",
+          "start_line": 137,
+          "end_line": 139,
+          "signature": "pub fn get_config() -> &'static CookbookConfig {"
+        },
+        {
+          "name": "translate_mirror",
+          "qualified_name": "translate_mirror",
+          "kind": "function",
+          "start_line": 141,
+          "end_line": 173,
+          "signature": "pub fn translate_mirror(original_url: &str) -> String {"
+        },
+        {
+          "name": "tests",
+          "qualified_name": "tests",
+          "kind": "module",
+          "start_line": 176,
+          "end_line": 243,
+          "signature": "mod tests {"
+        },
+        {
+          "name": "setup_test_config",
+          "qualified_name": "setup_test_config",
+          "kind": "function",
+          "start_line": 179,
+          "end_line": 190,
+          "signature": "fn setup_test_config() {"
+        },
+        {
+          "name": "test_parse_cook",
+          "qualified_name": "test_parse_cook",
+          "kind": "function",
+          "start_line": 193,
+          "end_line": 201,
+          "signature": "fn test_parse_cook() {"
+        },
+        {
+          "name": "test_exact_match",
+          "qualified_name": "test_exact_match",
+          "kind": "function",
+          "start_line": 204,
+          "end_line": 208,
+          "signature": "fn test_exact_match() {"
+        },
+        {
+          "name": "test_prefix_match",
+          "qualified_name": "test_prefix_match",
+          "kind": "function",
+          "start_line": 211,
+          "end_line": 221,
+          "signature": "fn test_prefix_match() {"
+        },
+        {
+          "name": "test_longest_prefix_match",
+          "qualified_name": "test_longest_prefix_match",
+          "kind": "function",
+          "start_line": 224,
+          "end_line": 232,
+          "signature": "fn test_longest_prefix_match() {"
+        },
+        {
+          "name": "test_no_match",
+          "qualified_name": "test_no_match",
+          "kind": "function",
+          "start_line": 235,
+          "end_line": 242,
+          "signature": "fn test_no_match() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.037776596Z"
+    },
+    "src/bin/cook.rs": {
+      "relative_path": "src/bin/cook.rs",
+      "language": "rust",
+      "size_bytes": 4713,
+      "line_count": 165,
+      "content_hash": "62ab30ba5c0d3e79c5f76290aae5bccfe76c3119620f4e0c7be99d54354bdf8d",
+      "symbols": [
+        {
+          "name": "cook",
+          "qualified_name": "cook",
+          "kind": "function",
+          "start_line": 14,
+          "end_line": 50,
+          "signature": "fn cook("
+        },
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 52,
+          "end_line": 165,
+          "signature": "fn main() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.052521764Z"
+    },
+    "src/cook/pty.rs": {
+      "relative_path": "src/cook/pty.rs",
+      "language": "rust",
+      "size_bytes": 10100,
+      "line_count": 356,
+      "content_hash": "7b7c5aa54ba5ce2e29b1b4b59d11c83ae28f92f8fd06b10499ebc4431d042c01",
+      "symbols": [
+        {
+          "name": "PtyOut",
+          "qualified_name": "PtyOut",
+          "kind": "type",
+          "start_line": 32,
+          "end_line": 32,
+          "signature": "pub type PtyOut<'a> = Option<(&'a mut UnixSlavePty, &'a mut PipeWriter)>;"
+        },
+        {
+          "name": "setup_pty",
+          "qualified_name": "setup_pty",
+          "kind": "function",
+          "start_line": 34,
+          "end_line": 57,
+          "signature": "pub fn setup_pty() -> ("
+        },
+        {
+          "name": "flush_pty",
+          "qualified_name": "flush_pty",
+          "kind": "function",
+          "start_line": 59,
+          "end_line": 68,
+          "signature": "pub fn flush_pty(logger: &mut PtyOut) {"
+        },
+        {
+          "name": "spawn_to_pipe",
+          "qualified_name": "spawn_to_pipe",
+          "kind": "function",
+          "start_line": 70,
+          "end_line": 75,
+          "signature": "pub fn spawn_to_pipe(command: &mut Command, stdout_pipe: &PtyOut) -> Result<Child, Error> {"
+        },
+        {
+          "name": "UnixPtySystem",
+          "qualified_name": "UnixPtySystem",
+          "kind": "struct",
+          "start_line": 83,
+          "end_line": 83,
+          "signature": "pub struct UnixPtySystem {}"
+        },
+        {
+          "name": "PtySize",
+          "qualified_name": "PtySize",
+          "kind": "struct",
+          "start_line": 87,
+          "end_line": 98,
+          "signature": "pub struct PtySize {"
+        },
+        {
+          "name": "default",
+          "qualified_name": "impl Default for PtySize::default",
+          "kind": "method",
+          "start_line": 101,
+          "end_line": 108,
+          "signature": "fn default() -> Self {"
+        },
+        {
+          "name": "openpty",
+          "qualified_name": "openpty",
+          "kind": "function",
+          "start_line": 111,
+          "end_line": 153,
+          "signature": "fn openpty(size: PtySize) -> anyhow::Result<(UnixMasterPty, UnixSlavePty)> {"
+        },
+        {
+          "name": "PtyPair",
+          "qualified_name": "PtyPair",
+          "kind": "struct",
+          "start_line": 155,
+          "end_line": 160,
+          "signature": "pub struct PtyPair {"
+        },
+        {
+          "name": "openpty",
+          "qualified_name": "impl UnixPtySystem::openpty",
+          "kind": "method",
+          "start_line": 163,
+          "end_line": 169,
+          "signature": "fn openpty(&self, size: PtySize) -> anyhow::Result<PtyPair> {"
+        },
+        {
+          "name": "PtyFd",
+          "qualified_name": "PtyFd",
+          "kind": "struct",
+          "start_line": 172,
+          "end_line": 172,
+          "signature": "struct PtyFd(pub FileDescriptor);"
+        },
+        {
+          "name": "Target",
+          "qualified_name": "impl std::ops::Deref for PtyFd::Target",
+          "kind": "type",
+          "start_line": 174,
+          "end_line": 174,
+          "signature": "type Target = FileDescriptor;"
+        },
+        {
+          "name": "deref",
+          "qualified_name": "impl std::ops::Deref for PtyFd::deref",
+          "kind": "method",
+          "start_line": 175,
+          "end_line": 177,
+          "signature": "fn deref(&self) -> &FileDescriptor {"
+        },
+        {
+          "name": "deref_mut",
+          "qualified_name": "impl std::ops::DerefMut for PtyFd::deref_mut",
+          "kind": "method",
+          "start_line": 180,
+          "end_line": 182,
+          "signature": "fn deref_mut(&mut self) -> &mut FileDescriptor {"
+        },
+        {
+          "name": "read",
+          "qualified_name": "impl Read for PtyFd::read",
+          "kind": "method",
+          "start_line": 186,
+          "end_line": 197,
+          "signature": "fn read(&mut self, buf: &mut [u8]) -> Result<usize, io::Error> {"
+        },
+        {
+          "name": "resize",
+          "qualified_name": "impl PtyFd::resize",
+          "kind": "method",
+          "start_line": 201,
+          "end_line": 224,
+          "signature": "fn resize(&self, size: PtySize) -> Result<(), Error> {"
+        },
+        {
+          "name": "get_size",
+          "qualified_name": "impl PtyFd::get_size",
+          "kind": "method",
+          "start_line": 226,
+          "end_line": 247,
+          "signature": "fn get_size(&self) -> Result<PtySize, Error> {"
+        },
+        {
+          "name": "spawn_command",
+          "qualified_name": "impl PtyFd::spawn_command",
+          "kind": "method",
+          "start_line": 249,
+          "end_line": 294,
+          "signature": "fn spawn_command(&self, cmd: &mut Command) -> anyhow::Result<std::process::Child> {"
+        },
+        {
+          "name": "flush",
+          "qualified_name": "impl PtyFd::flush",
+          "kind": "method",
+          "start_line": 296,
+          "end_line": 298,
+          "signature": "fn flush(&mut self) -> std::io::Result<()> {"
+        },
+        {
+          "name": "UnixMasterPty",
+          "qualified_name": "UnixMasterPty",
+          "kind": "struct",
+          "start_line": 303,
+          "end_line": 305,
+          "signature": "pub struct UnixMasterPty {"
+        },
+        {
+          "name": "UnixSlavePty",
+          "qualified_name": "UnixSlavePty",
+          "kind": "struct",
+          "start_line": 309,
+          "end_line": 311,
+          "signature": "pub struct UnixSlavePty {"
+        },
+        {
+          "name": "cloexec",
+          "qualified_name": "cloexec",
+          "kind": "function",
+          "start_line": 314,
+          "end_line": 330,
+          "signature": "fn cloexec(fd: RawFd) -> Result<(), Error> {"
+        },
+        {
+          "name": "spawn_command",
+          "qualified_name": "impl UnixSlavePty::spawn_command",
+          "kind": "method",
+          "start_line": 333,
+          "end_line": 335,
+          "signature": "fn spawn_command(&self, builder: &mut Command) -> Result<std::process::Child, Error> {"
+        },
+        {
+          "name": "flush",
+          "qualified_name": "impl UnixSlavePty::flush",
+          "kind": "method",
+          "start_line": 336,
+          "end_line": 338,
+          "signature": "fn flush(&mut self) -> Result<(), anyhow::Error> {"
+        },
+        {
+          "name": "resize",
+          "qualified_name": "impl UnixMasterPty::resize",
+          "kind": "method",
+          "start_line": 343,
+          "end_line": 345,
+          "signature": "fn resize(&self, size: PtySize) -> Result<(), Error> {"
+        },
+        {
+          "name": "get_size",
+          "qualified_name": "impl UnixMasterPty::get_size",
+          "kind": "method",
+          "start_line": 348,
+          "end_line": 350,
+          "signature": "fn get_size(&self) -> Result<PtySize, Error> {"
+        },
+        {
+          "name": "try_clone_reader",
+          "qualified_name": "impl UnixMasterPty::try_clone_reader",
+          "kind": "method",
+          "start_line": 352,
+          "end_line": 355,
+          "signature": "fn try_clone_reader(&self) -> Result<Box<dyn Read + Send>, Error> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.041720831Z"
+    },
+    "src/blake3.rs": {
+      "relative_path": "src/blake3.rs",
+      "language": "rust",
+      "size_bytes": 888,
+      "line_count": 31,
+      "content_hash": "21f1c5c31a48aee7f201b84626d14b8dc2e709e6c5e5a0de0aec702062325bbe",
+      "symbols": [
+        {
+          "name": "blake3_progress",
+          "qualified_name": "blake3_progress",
+          "kind": "function",
+          "start_line": 6,
+          "end_line": 23,
+          "signature": "pub fn blake3_progress<P: AsRef<Path>>(path: P) -> Result<String> {"
+        },
+        {
+          "name": "blake3_silent",
+          "qualified_name": "blake3_silent",
+          "kind": "function",
+          "start_line": 25,
+          "end_line": 31,
+          "signature": "pub fn blake3_silent<P: AsRef<Path>>(path: P) -> Result<String> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.054534249Z"
+    },
+    "pkgar/pkgar/Cargo.toml": {
+      "relative_path": "pkgar/pkgar/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 735,
+      "line_count": 32,
+      "content_hash": "1f8f1da4439ad84dc706902800ac70c23157ac23af2fa89d91aa63b1a0f3ae8a",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[package]"
+        },
+        {
+          "name": "dependencies",
+          "qualified_name": "[dependencies]",
+          "kind": "module",
+          "start_line": 10,
+          "end_line": 10,
+          "signature": "[dependencies]"
+        },
+        {
+          "name": "dependencies.clap",
+          "qualified_name": "[dependencies.clap]",
+          "kind": "module",
+          "start_line": 17,
+          "end_line": 17,
+          "signature": "[dependencies.clap]"
+        },
+        {
+          "name": "dependencies.blake3",
+          "qualified_name": "[dependencies.blake3]",
+          "kind": "module",
+          "start_line": 21,
+          "end_line": 21,
+          "signature": "[dependencies.blake3]"
+        },
+        {
+          "name": "dev-dependencies",
+          "qualified_name": "[dev-dependencies]",
+          "kind": "module",
+          "start_line": 26,
+          "end_line": 26,
+          "signature": "[dev-dependencies]"
+        },
+        {
+          "name": "features",
+          "qualified_name": "[features]",
+          "kind": "module",
+          "start_line": 30,
+          "end_line": 30,
+          "signature": "[features]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.064523064Z"
+    },
+    "src/lib.rs": {
+      "relative_path": "src/lib.rs",
+      "language": "rust",
+      "size_bytes": 399,
+      "line_count": 16,
+      "content_hash": "2a46823da9830a32cb0e358f1e75e6185c92de6bb1b2bacf0f6b3e9b7d0cc441",
+      "symbols": [
+        {
+          "name": "blake3",
+          "qualified_name": "blake3",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "pub mod blake3;"
+        },
+        {
+          "name": "config",
+          "qualified_name": "config",
+          "kind": "module",
+          "start_line": 2,
+          "end_line": 2,
+          "signature": "pub mod config;"
+        },
+        {
+          "name": "cook",
+          "qualified_name": "cook",
+          "kind": "module",
+          "start_line": 3,
+          "end_line": 3,
+          "signature": "pub mod cook;"
+        },
+        {
+          "name": "recipe",
+          "qualified_name": "recipe",
+          "kind": "module",
+          "start_line": 4,
+          "end_line": 4,
+          "signature": "pub mod recipe;"
+        },
+        {
+          "name": "progress_bar",
+          "qualified_name": "progress_bar",
+          "kind": "module",
+          "start_line": 6,
+          "end_line": 6,
+          "signature": "mod progress_bar;"
+        },
+        {
+          "name": "WALK_DEPTH",
+          "qualified_name": "WALK_DEPTH",
+          "kind": "constant",
+          "start_line": 9,
+          "end_line": 9,
+          "signature": "pub const WALK_DEPTH: usize = 16;"
+        },
+        {
+          "name": "REMOTE_PKG_SOURCE",
+          "qualified_name": "REMOTE_PKG_SOURCE",
+          "kind": "constant",
+          "start_line": 12,
+          "end_line": 12,
+          "signature": "pub const REMOTE_PKG_SOURCE: &str = \"https://static.redox-os.org/pkg\";"
+        },
+        {
+          "name": "is_redox",
+          "qualified_name": "is_redox",
+          "kind": "function",
+          "start_line": 14,
+          "end_line": 16,
+          "signature": "pub fn is_redox() -> bool {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.036805379Z"
+    },
+    "src/cook/fs.rs": {
+      "relative_path": "src/cook/fs.rs",
+      "language": "rust",
+      "size_bytes": 6549,
+      "line_count": 236,
+      "content_hash": "1fe1c074c78e64e636bc4b9dc6ac2fde8c7938eb5d474cb3a4b95bfacbf30266",
+      "symbols": [
+        {
+          "name": "remove_all",
+          "qualified_name": "remove_all",
+          "kind": "function",
+          "start_line": 18,
+          "end_line": 25,
+          "signature": "pub fn remove_all(path: &Path) -> Result<(), String> {"
+        },
+        {
+          "name": "create_dir",
+          "qualified_name": "create_dir",
+          "kind": "function",
+          "start_line": 27,
+          "end_line": 30,
+          "signature": "pub fn create_dir(dir: &Path) -> Result<(), String> {"
+        },
+        {
+          "name": "create_dir_clean",
+          "qualified_name": "create_dir_clean",
+          "kind": "function",
+          "start_line": 32,
+          "end_line": 37,
+          "signature": "pub fn create_dir_clean(dir: &Path) -> Result<(), String> {"
+        },
+        {
+          "name": "create_target_dir",
+          "qualified_name": "create_target_dir",
+          "kind": "function",
+          "start_line": 39,
+          "end_line": 49,
+          "signature": "pub fn create_target_dir(recipe_dir: &Path) -> Result<PathBuf, String> {"
+        },
+        {
+          "name": "copy_dir_all",
+          "qualified_name": "copy_dir_all",
+          "kind": "function",
+          "start_line": 51,
+          "end_line": 63,
+          "signature": "pub fn copy_dir_all(src: impl AsRef<Path>, dst: impl AsRef<Path>) -> io::Result<()> {"
+        },
+        {
+          "name": "symlink",
+          "qualified_name": "symlink",
+          "kind": "function",
+          "start_line": 65,
+          "end_line": 75,
+          "signature": "pub fn symlink(original: impl AsRef<Path>, link: impl AsRef<Path>) -> Result<(), String> {"
+        },
+        {
+          "name": "modified",
+          "qualified_name": "modified",
+          "kind": "function",
+          "start_line": 77,
+          "end_line": 94,
+          "signature": "pub fn modified(path: &Path) -> Result<SystemTime, String> {"
+        },
+        {
+          "name": "modified_dir_inner",
+          "qualified_name": "modified_dir_inner",
+          "kind": "function",
+          "start_line": 96,
+          "end_line": 109,
+          "signature": "pub fn modified_dir_inner<F: FnMut(&DirEntry) -> bool>("
+        },
+        {
+          "name": "modified_dir",
+          "qualified_name": "modified_dir",
+          "kind": "function",
+          "start_line": 111,
+          "end_line": 120,
+          "signature": "pub fn modified_dir(dir: &Path) -> Result<SystemTime, String> {"
+        },
+        {
+          "name": "modified_dir_ignore_git",
+          "qualified_name": "modified_dir_ignore_git",
+          "kind": "function",
+          "start_line": 122,
+          "end_line": 138,
+          "signature": "pub fn modified_dir_ignore_git(dir: &Path) -> Result<SystemTime, String> {"
+        },
+        {
+          "name": "rename",
+          "qualified_name": "rename",
+          "kind": "function",
+          "start_line": 140,
+          "end_line": 150,
+          "signature": "pub fn rename(src: &Path, dst: &Path) -> Result<(), String> {"
+        },
+        {
+          "name": "run_command",
+          "qualified_name": "run_command",
+          "kind": "function",
+          "start_line": 152,
+          "end_line": 166,
+          "signature": "pub fn run_command(mut command: process::Command, stdout_pipe: &PtyOut) -> Result<(), String> {"
+        },
+        {
+          "name": "run_command_stdin",
+          "qualified_name": "run_command_stdin",
+          "kind": "function",
+          "start_line": 168,
+          "end_line": 200,
+          "signature": "pub fn run_command_stdin("
+        },
+        {
+          "name": "serialize_and_write",
+          "qualified_name": "serialize_and_write",
+          "kind": "function",
+          "start_line": 202,
+          "end_line": 214,
+          "signature": "pub fn serialize_and_write<T: Serialize>(file_path: &Path, content: &T) -> Result<(), String> {"
+        },
+        {
+          "name": "offline_check_exists",
+          "qualified_name": "offline_check_exists",
+          "kind": "function",
+          "start_line": 216,
+          "end_line": 224,
+          "signature": "pub fn offline_check_exists(path: &PathBuf) -> Result<(), String> {"
+        },
+        {
+          "name": "download_wget",
+          "qualified_name": "download_wget",
+          "kind": "function",
+          "start_line": 226,
+          "end_line": 236,
+          "signature": "pub fn download_wget(url: &str, dest: &PathBuf, logger: &PtyOut) -> Result<(), String> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.038661140Z"
+    },
+    "pkgar/pkgar/src/main.rs": {
+      "relative_path": "pkgar/pkgar/src/main.rs",
+      "language": "rust",
+      "size_bytes": 4852,
+      "line_count": 146,
+      "content_hash": "ca1100872366e14b624ce01292d578fdd61412e6d9d974ae6374994c9d997d96",
+      "symbols": [
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 10,
+          "end_line": 146,
+          "signature": "fn main() -> anyhow::Result<()> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.063340506Z"
+    },
+    "src/recipe.rs": {
+      "relative_path": "src/recipe.rs",
+      "language": "rust",
+      "size_bytes": 14884,
+      "line_count": 495,
+      "content_hash": "05d1517718a9611980cec6a917bd3f8b4d207baa6236a580ef72d2da68e0be19",
+      "symbols": [
+        {
+          "name": "SourceRecipe",
+          "qualified_name": "SourceRecipe",
+          "kind": "enum",
+          "start_line": 20,
+          "end_line": 68,
+          "signature": "pub enum SourceRecipe {"
+        },
+        {
+          "name": "guess_version",
+          "qualified_name": "impl SourceRecipe::guess_version",
+          "kind": "method",
+          "start_line": 71,
+          "end_line": 87,
+          "signature": "pub fn guess_version(&self) -> Option<String> {"
+        },
+        {
+          "name": "BuildKind",
+          "qualified_name": "BuildKind",
+          "kind": "enum",
+          "start_line": 93,
+          "end_line": 129,
+          "signature": "pub enum BuildKind {"
+        },
+        {
+          "name": "default",
+          "qualified_name": "impl Default for BuildKind::default",
+          "kind": "method",
+          "start_line": 132,
+          "end_line": 134,
+          "signature": "fn default() -> Self {"
+        },
+        {
+          "name": "BuildRecipe",
+          "qualified_name": "BuildRecipe",
+          "kind": "struct",
+          "start_line": 138,
+          "end_line": 145,
+          "signature": "pub struct BuildRecipe {"
+        },
+        {
+          "name": "PackageRecipe",
+          "qualified_name": "PackageRecipe",
+          "kind": "struct",
+          "start_line": 148,
+          "end_line": 153,
+          "signature": "pub struct PackageRecipe {"
+        },
+        {
+          "name": "Recipe",
+          "qualified_name": "Recipe",
+          "kind": "struct",
+          "start_line": 157,
+          "end_line": 166,
+          "signature": "pub struct Recipe {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl BuildRecipe::new",
+          "kind": "method",
+          "start_line": 169,
+          "end_line": 173,
+          "signature": "pub fn new(kind: BuildKind) -> Self {"
+        },
+        {
+          "name": "set_as_remote",
+          "qualified_name": "impl BuildRecipe::set_as_remote",
+          "kind": "method",
+          "start_line": 175,
+          "end_line": 178,
+          "signature": "pub fn set_as_remote(&mut self) {"
+        },
+        {
+          "name": "set_as_none",
+          "qualified_name": "impl BuildRecipe::set_as_none",
+          "kind": "method",
+          "start_line": 180,
+          "end_line": 184,
+          "signature": "pub fn set_as_none(&mut self) {"
+        },
+        {
+          "name": "CookRecipe",
+          "qualified_name": "CookRecipe",
+          "kind": "struct",
+          "start_line": 188,
+          "end_line": 194,
+          "signature": "pub struct CookRecipe {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl Recipe::new",
+          "kind": "method",
+          "start_line": 197,
+          "end_line": 206,
+          "signature": "pub fn new(file: &PathBuf) -> Result<Recipe, PackageError> {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl CookRecipe::new",
+          "kind": "method",
+          "start_line": 210,
+          "end_line": 217,
+          "signature": "pub fn new(name: PackageName, dir: PathBuf, recipe: Recipe) -> Result<Self, PackageError> {"
+        },
+        {
+          "name": "from_name",
+          "qualified_name": "impl CookRecipe::from_name",
+          "kind": "method",
+          "start_line": 219,
+          "end_line": 228,
+          "signature": "pub fn from_name("
+        },
+        {
+          "name": "from_path",
+          "qualified_name": "impl CookRecipe::from_path",
+          "kind": "method",
+          "start_line": 230,
+          "end_line": 240,
+          "signature": "pub fn from_path(dir: &Path, read_recipe: bool) -> Result<Self, PackageError> {"
+        },
+        {
+          "name": "new_recursive",
+          "qualified_name": "impl CookRecipe::new_recursive",
+          "kind": "method",
+          "start_line": 242,
+          "end_line": 335,
+          "signature": "pub fn new_recursive("
+        },
+        {
+          "name": "get_build_deps_recursive",
+          "qualified_name": "impl CookRecipe::get_build_deps_recursive",
+          "kind": "method",
+          "start_line": 337,
+          "end_line": 360,
+          "signature": "pub fn get_build_deps_recursive("
+        },
+        {
+          "name": "get_package_deps_recursive",
+          "qualified_name": "impl CookRecipe::get_package_deps_recursive",
+          "kind": "method",
+          "start_line": 362,
+          "end_line": 379,
+          "signature": "pub fn get_package_deps_recursive("
+        },
+        {
+          "name": "AutoDeps",
+          "qualified_name": "AutoDeps",
+          "kind": "struct",
+          "start_line": 383,
+          "end_line": 385,
+          "signature": "pub struct AutoDeps {"
+        },
+        {
+          "name": "tests",
+          "qualified_name": "tests",
+          "kind": "module",
+          "start_line": 388,
+          "end_line": 495,
+          "signature": "mod tests {"
+        },
+        {
+          "name": "git_cargo_recipe",
+          "qualified_name": "git_cargo_recipe",
+          "kind": "function",
+          "start_line": 392,
+          "end_line": 427,
+          "signature": "fn git_cargo_recipe() {"
+        },
+        {
+          "name": "tar_custom_recipe",
+          "qualified_name": "tar_custom_recipe",
+          "kind": "function",
+          "start_line": 430,
+          "end_line": 467,
+          "signature": "fn tar_custom_recipe() {"
+        },
+        {
+          "name": "meta_recipe",
+          "qualified_name": "meta_recipe",
+          "kind": "function",
+          "start_line": 470,
+          "end_line": 494,
+          "signature": "fn meta_recipe() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.054210114Z"
+    },
+    "pkgar/pkgar-core/src/lib.rs": {
+      "relative_path": "pkgar/pkgar-core/src/lib.rs",
+      "language": "rust",
+      "size_bytes": 1308,
+      "line_count": 67,
+      "content_hash": "2b3067856b08baee31d55379f08eee5747461c9f853c68dfccc36288f30bcd55",
+      "symbols": [
+        {
+          "name": "entry",
+          "qualified_name": "entry",
+          "kind": "module",
+          "start_line": 20,
+          "end_line": 20,
+          "signature": "mod entry;"
+        },
+        {
+          "name": "error",
+          "qualified_name": "error",
+          "kind": "module",
+          "start_line": 21,
+          "end_line": 21,
+          "signature": "mod error;"
+        },
+        {
+          "name": "header",
+          "qualified_name": "header",
+          "kind": "module",
+          "start_line": 22,
+          "end_line": 22,
+          "signature": "mod header;"
+        },
+        {
+          "name": "package",
+          "qualified_name": "package",
+          "kind": "module",
+          "start_line": 23,
+          "end_line": 23,
+          "signature": "mod package;"
+        },
+        {
+          "name": "HEADER_SIZE",
+          "qualified_name": "HEADER_SIZE",
+          "kind": "constant",
+          "start_line": 25,
+          "end_line": 25,
+          "signature": "pub const HEADER_SIZE: usize = mem::size_of::<Header>();"
+        },
+        {
+          "name": "ENTRY_SIZE",
+          "qualified_name": "ENTRY_SIZE",
+          "kind": "constant",
+          "start_line": 26,
+          "end_line": 26,
+          "signature": "pub const ENTRY_SIZE: usize = mem::size_of::<Entry>();"
+        },
+        {
+          "name": "kind",
+          "qualified_name": "impl Mode::kind",
+          "kind": "method",
+          "start_line": 40,
+          "end_line": 42,
+          "signature": "pub fn kind(self) -> Mode {"
+        },
+        {
+          "name": "perm",
+          "qualified_name": "impl Mode::perm",
+          "kind": "method",
+          "start_line": 45,
+          "end_line": 47,
+          "signature": "pub fn perm(self) -> Mode {"
+        },
+        {
+          "name": "tests",
+          "qualified_name": "tests",
+          "kind": "module",
+          "start_line": 51,
+          "end_line": 67,
+          "signature": "mod tests {"
+        },
+        {
+          "name": "header_size",
+          "qualified_name": "header_size",
+          "kind": "function",
+          "start_line": 57,
+          "end_line": 60,
+          "signature": "fn header_size() {"
+        },
+        {
+          "name": "entry_size",
+          "qualified_name": "entry_size",
+          "kind": "function",
+          "start_line": 63,
+          "end_line": 66,
+          "signature": "fn entry_size() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.057834963Z"
+    },
+    "pkgar/pkgar/README.md": {
+      "relative_path": "pkgar/pkgar/README.md",
+      "language": "markdown",
+      "size_bytes": 3535,
+      "line_count": 75,
+      "content_hash": "da5c2c266a7b32f5960d8c013127f6c5c5bba87884b9a4a363d00e493bce082a",
+      "symbols": [
+        {
+          "name": "pkgar - Package Archive",
+          "qualified_name": "pkgar - Package Archive",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 2,
+          "signature": "# pkgar - Package Archive"
+        },
+        {
+          "name": "File Format - .pkgar",
+          "qualified_name": "File Format - .pkgar",
+          "kind": "module",
+          "start_line": 17,
+          "end_line": 18,
+          "signature": "## File Format - .pkgar"
+        },
+        {
+          "name": "Header Portion",
+          "qualified_name": "Header Portion",
+          "kind": "module",
+          "start_line": 25,
+          "end_line": 26,
+          "signature": "### Header Portion"
+        },
+        {
+          "name": "Header Struct",
+          "qualified_name": "Header Struct",
+          "kind": "module",
+          "start_line": 34,
+          "end_line": 35,
+          "signature": "#### Header Struct"
+        },
+        {
+          "name": "Entry Struct",
+          "qualified_name": "Entry Struct",
+          "kind": "module",
+          "start_line": 43,
+          "end_line": 44,
+          "signature": "#### Entry Struct"
+        },
+        {
+          "name": "Data Portion",
+          "qualified_name": "Data Portion",
+          "kind": "module",
+          "start_line": 53,
+          "end_line": 54,
+          "signature": "### Data Portion"
+        },
+        {
+          "name": "Operation",
+          "qualified_name": "Operation",
+          "kind": "module",
+          "start_line": 61,
+          "end_line": 62,
+          "signature": "### Operation"
+        },
+        {
+          "name": "Development",
+          "qualified_name": "Development",
+          "kind": "module",
+          "start_line": 70,
+          "end_line": 71,
+          "signature": "## Development"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.059926998Z"
+    },
+    "pkgar/pkgar/src/transaction.rs": {
+      "relative_path": "pkgar/pkgar/src/transaction.rs",
+      "language": "rust",
+      "size_bytes": 11536,
+      "line_count": 320,
+      "content_hash": "b5356a24c029e2b2e5a5464eff96a71fcabaa36d83a75fba177b2ce861127f89",
+      "symbols": [
+        {
+          "name": "file_exists",
+          "qualified_name": "file_exists",
+          "kind": "function",
+          "start_line": 15,
+          "end_line": 29,
+          "signature": "fn file_exists(path: impl AsRef<Path>) -> Result<bool, Error> {"
+        },
+        {
+          "name": "temp_path",
+          "qualified_name": "temp_path",
+          "kind": "function",
+          "start_line": 33,
+          "end_line": 65,
+          "signature": "fn temp_path(target_path: impl AsRef<Path>, entry_hash: Hash) -> Result<PathBuf, Error> {"
+        },
+        {
+          "name": "Action",
+          "qualified_name": "Action",
+          "kind": "enum",
+          "start_line": 67,
+          "end_line": 72,
+          "signature": "enum Action {"
+        },
+        {
+          "name": "commit",
+          "qualified_name": "impl Action::commit",
+          "kind": "method",
+          "start_line": 75,
+          "end_line": 99,
+          "signature": "fn commit(&self) -> Result<(), Error> {"
+        },
+        {
+          "name": "abort",
+          "qualified_name": "impl Action::abort",
+          "kind": "method",
+          "start_line": 101,
+          "end_line": 110,
+          "signature": "fn abort(&self) -> Result<(), Error> {"
+        },
+        {
+          "name": "Transaction",
+          "qualified_name": "Transaction",
+          "kind": "struct",
+          "start_line": 113,
+          "end_line": 115,
+          "signature": "pub struct Transaction {"
+        },
+        {
+          "name": "install",
+          "qualified_name": "impl Transaction::install",
+          "kind": "method",
+          "start_line": 118,
+          "end_line": 205,
+          "signature": "pub fn install<Pkg>(src: &mut Pkg, base_dir: impl AsRef<Path>) -> anyhow::Result<Transaction>"
+        },
+        {
+          "name": "replace",
+          "qualified_name": "impl Transaction::replace",
+          "kind": "method",
+          "start_line": 207,
+          "end_line": 236,
+          "signature": "pub fn replace<Pkg>("
+        },
+        {
+          "name": "remove",
+          "qualified_name": "impl Transaction::remove",
+          "kind": "method",
+          "start_line": 238,
+          "end_line": 275,
+          "signature": "pub fn remove<Pkg>(pkg: &mut Pkg, base_dir: impl AsRef<Path>) -> anyhow::Result<Transaction>"
+        },
+        {
+          "name": "commit",
+          "qualified_name": "impl Transaction::commit",
+          "kind": "method",
+          "start_line": 277,
+          "end_line": 292,
+          "signature": "pub fn commit(&mut self) -> Result<usize, Error> {"
+        },
+        {
+          "name": "abort",
+          "qualified_name": "impl Transaction::abort",
+          "kind": "method",
+          "start_line": 298,
+          "end_line": 319,
+          "signature": "pub fn abort(&mut self) -> anyhow::Result<usize> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.064468448Z"
+    },
+    "src/bin/list_recipes.rs": {
+      "relative_path": "src/bin/list_recipes.rs",
+      "language": "rust",
+      "size_bytes": 647,
+      "line_count": 28,
+      "content_hash": "eea0efee695b688a6e7b4aa50b20c060d9a08bc220d60751dbf5d4aecdfa287f",
+      "symbols": [
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 5,
+          "end_line": 28,
+          "signature": "fn main() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.052724793Z"
+    },
+    "pkgar/test.sh": {
+      "relative_path": "pkgar/test.sh",
+      "language": "bash",
+      "size_bytes": 1537,
+      "line_count": 75,
+      "content_hash": "fd6036b78ded110a681c52366a5eb350d70178730c61fd923cf892da4653c646",
+      "symbols": [],
+      "last_scanned_at": "2026-12-03T06:56:41.057411095Z"
+    },
+    "pkgar/pkgar-repo/src/package.rs": {
+      "relative_path": "pkgar/pkgar-repo/src/package.rs",
+      "language": "rust",
+      "size_bytes": 1805,
+      "line_count": 64,
+      "content_hash": "4719b9f1f33020b2658d36320c0c797669f86b7a83ef97ca21290e00a67bbc5f",
+      "symbols": [
+        {
+          "name": "PackageUrl",
+          "qualified_name": "PackageUrl",
+          "kind": "struct",
+          "start_line": 6,
+          "end_line": 10,
+          "signature": "pub struct PackageUrl<'a> {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl PackageUrl<'a>::new",
+          "kind": "method",
+          "start_line": 13,
+          "end_line": 27,
+          "signature": "pub fn new("
+        },
+        {
+          "name": "Err",
+          "qualified_name": "impl PackageSrc for PackageUrl<'_>::Err",
+          "kind": "type",
+          "start_line": 31,
+          "end_line": 31,
+          "signature": "type Err = Error;"
+        },
+        {
+          "name": "header",
+          "qualified_name": "impl PackageSrc for PackageUrl<'_>::header",
+          "kind": "method",
+          "start_line": 33,
+          "end_line": 35,
+          "signature": "fn header(&self) -> Header {"
+        },
+        {
+          "name": "read_at",
+          "qualified_name": "impl PackageSrc for PackageUrl<'_>::read_at",
+          "kind": "method",
+          "start_line": 37,
+          "end_line": 63,
+          "signature": "fn read_at(&mut self, offset: u64, buf: &mut [u8]) -> Result<usize, Self::Err> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.059339281Z"
+    },
+    "pkgar/Cargo.toml": {
+      "relative_path": "pkgar/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 108,
+      "line_count": 8,
+      "content_hash": "6f32123937162f5bd66a0c80d6461b6210d55eff3aa036c6e55942d12955208a",
+      "symbols": [
+        {
+          "name": "workspace",
+          "qualified_name": "[workspace]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[workspace]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.058885730Z"
+    },
+    ".cargo/config.toml": {
+      "relative_path": ".cargo/config.toml",
+      "language": "toml",
+      "size_bytes": 555,
+      "line_count": 26,
+      "content_hash": "1bdc1890798ca0454bfa34237ad58ea65f4bd54d832857eb94c1e5131b98c04e",
+      "symbols": [
+        {
+          "name": "target.aarch64-unknown-redox",
+          "qualified_name": "[target.aarch64-unknown-redox]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[target.aarch64-unknown-redox]"
+        },
+        {
+          "name": "target.i586-unknown-redox",
+          "qualified_name": "[target.i586-unknown-redox]",
+          "kind": "module",
+          "start_line": 5,
+          "end_line": 5,
+          "signature": "[target.i586-unknown-redox]"
+        },
+        {
+          "name": "target.i686-unknown-redox",
+          "qualified_name": "[target.i686-unknown-redox]",
+          "kind": "module",
+          "start_line": 9,
+          "end_line": 9,
+          "signature": "[target.i686-unknown-redox]"
+        },
+        {
+          "name": "target.x86_64-unknown-redox",
+          "qualified_name": "[target.x86_64-unknown-redox]",
+          "kind": "module",
+          "start_line": 13,
+          "end_line": 13,
+          "signature": "[target.x86_64-unknown-redox]"
+        },
+        {
+          "name": "target.riscv64gc-unknown-redox",
+          "qualified_name": "[target.riscv64gc-unknown-redox]",
+          "kind": "module",
+          "start_line": 17,
+          "end_line": 17,
+          "signature": "[target.riscv64gc-unknown-redox]"
+        },
+        {
+          "name": "env",
+          "qualified_name": "[env]",
+          "kind": "module",
+          "start_line": 21,
+          "end_line": 21,
+          "signature": "[env]"
+        },
+        {
+          "name": "target.x86_64-unknown-linux-gnu",
+          "qualified_name": "[target.x86_64-unknown-linux-gnu]",
+          "kind": "module",
+          "start_line": 24,
+          "end_line": 24,
+          "signature": "[target.x86_64-unknown-linux-gnu]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.066959419Z"
+    },
+    "pkgar/pkgar-repo/src/lib.rs": {
+      "relative_path": "pkgar/pkgar-repo/src/lib.rs",
+      "language": "rust",
+      "size_bytes": 1164,
+      "line_count": 54,
+      "content_hash": "06e9e18a403428ecb262a3e326d2d2747c2d62a12b6abbd7d71b9ab53561e340",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "package",
+          "kind": "module",
+          "start_line": 3,
+          "end_line": 3,
+          "signature": "mod package;"
+        },
+        {
+          "name": "Error",
+          "qualified_name": "Error",
+          "kind": "enum",
+          "start_line": 9,
+          "end_line": 12,
+          "signature": "pub enum Error {"
+        },
+        {
+          "name": "source",
+          "qualified_name": "impl error::Error for Error::source",
+          "kind": "method",
+          "start_line": 15,
+          "end_line": 20,
+          "signature": "fn source(&self) -> Option<&(dyn error::Error + 'static)> {"
+        },
+        {
+          "name": "fmt",
+          "qualified_name": "impl fmt::Display for Error::fmt",
+          "kind": "method",
+          "start_line": 24,
+          "end_line": 29,
+          "signature": "fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<std::io::Error> for Error::from",
+          "kind": "method",
+          "start_line": 33,
+          "end_line": 35,
+          "signature": "fn from(source: std::io::Error) -> Self {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<pkgar::Error> for Error::from",
+          "kind": "method",
+          "start_line": 39,
+          "end_line": 41,
+          "signature": "fn from(other: pkgar::Error) -> Self {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<pkgar_core::Error> for Error::from",
+          "kind": "method",
+          "start_line": 45,
+          "end_line": 47,
+          "signature": "fn from(other: pkgar_core::Error) -> Self {"
+        },
+        {
+          "name": "from",
+          "qualified_name": "impl From<reqwest::Error> for Error::from",
+          "kind": "method",
+          "start_line": 51,
+          "end_line": 53,
+          "signature": "fn from(other: reqwest::Error) -> Self {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.059105382Z"
+    },
+    "src/cook/package.rs": {
+      "relative_path": "src/cook/package.rs",
+      "language": "rust",
+      "size_bytes": 3077,
+      "line_count": 107,
+      "content_hash": "37f1824e20061166deda4c4a4810e22e1f482ffa2933d14294f318dfc4b4f124",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "package",
+          "kind": "function",
+          "start_line": 11,
+          "end_line": 66,
+          "signature": "pub fn package("
+        },
+        {
+          "name": "package_toml",
+          "qualified_name": "package_toml",
+          "kind": "function",
+          "start_line": 68,
+          "end_line": 91,
+          "signature": "pub fn package_toml("
+        },
+        {
+          "name": "package_version",
+          "qualified_name": "package_version",
+          "kind": "function",
+          "start_line": 93,
+          "end_line": 107,
+          "signature": "fn package_version(recipe: &Recipe) -> String {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.044239109Z"
+    },
+    "pkgar/pkgar-keys/src/error.rs": {
+      "relative_path": "pkgar/pkgar-keys/src/error.rs",
+      "language": "rust",
+      "size_bytes": 1140,
+      "line_count": 43,
+      "content_hash": "f5ff1ea2d281fadf2dd60603933d232f4a73280879bae53f0ec6ab63e13ad1d6",
+      "symbols": [
+        {
+          "name": "Error",
+          "qualified_name": "Error",
+          "kind": "enum",
+          "start_line": 6,
+          "end_line": 25,
+          "signature": "pub enum Error {"
+        },
+        {
+          "name": "fmt",
+          "qualified_name": "impl fmt::Debug for Error::fmt",
+          "kind": "method",
+          "start_line": 28,
+          "end_line": 42,
+          "signature": "fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.066896491Z"
+    },
+    "pkgar/pkgar/fuzz/Cargo.toml": {
+      "relative_path": "pkgar/pkgar/fuzz/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 393,
+      "line_count": 22,
+      "content_hash": "3c4b68cd51a2a6dc1cadb9c9d2b9fdda9f2859f8fd290f7b6e48cf1e30da1665",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 2,
+          "end_line": 2,
+          "signature": "[package]"
+        },
+        {
+          "name": "package.metadata",
+          "qualified_name": "[package.metadata]",
+          "kind": "module",
+          "start_line": 8,
+          "end_line": 8,
+          "signature": "[package.metadata]"
+        },
+        {
+          "name": "dependencies.pkgar",
+          "qualified_name": "[dependencies.pkgar]",
+          "kind": "module",
+          "start_line": 11,
+          "end_line": 11,
+          "signature": "[dependencies.pkgar]"
+        },
+        {
+          "name": "dependencies.libfuzzer-sys",
+          "qualified_name": "[dependencies.libfuzzer-sys]",
+          "kind": "module",
+          "start_line": 13,
+          "end_line": 13,
+          "signature": "[dependencies.libfuzzer-sys]"
+        },
+        {
+          "name": "workspace",
+          "qualified_name": "[workspace]",
+          "kind": "module",
+          "start_line": 17,
+          "end_line": 17,
+          "signature": "[workspace]"
+        },
+        {
+          "name": "bin",
+          "qualified_name": "[bin]",
+          "kind": "module",
+          "start_line": 20,
+          "end_line": 20,
+          "signature": "[[bin]]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.064751027Z"
+    },
+    "pkgar/pkgar-repo/Cargo.toml": {
+      "relative_path": "pkgar/pkgar-repo/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 456,
+      "line_count": 13,
+      "content_hash": "f69cdcc19aac07c1ca535a7d2c9d74ff817d50a7e59d44dfc6325573793f2ea8",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[package]"
+        },
+        {
+          "name": "dependencies",
+          "qualified_name": "[dependencies]",
+          "kind": "module",
+          "start_line": 10,
+          "end_line": 10,
+          "signature": "[dependencies]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.059361840Z"
+    },
+    ".idea/vcs.xml": {
+      "relative_path": ".idea/vcs.xml",
+      "language": "xml",
+      "size_bytes": 830,
+      "line_count": 14,
+      "content_hash": "ce60a9edcfd88799bfde37a045bac3a01f51897f26b9602a2e315c38529529b1",
+      "symbols": [],
+      "last_scanned_at": "2026-12-03T06:56:41.036678337Z"
+    },
+    "config.sh": {
+      "relative_path": "config.sh",
+      "language": "bash",
+      "size_bytes": 1482,
+      "line_count": 78,
+      "content_hash": "1d9f9abe29d99a4fd4fd7dec4e2fea6b58194d84e443f511ec4b7a827faec124",
+      "symbols": [
+        {
+          "name": "pkgar",
+          "qualified_name": "pkgar",
+          "kind": "function",
+          "start_line": 60,
+          "end_line": 62,
+          "signature": "function pkgar {"
+        },
+        {
+          "name": "cook",
+          "qualified_name": "cook",
+          "kind": "function",
+          "start_line": 63,
+          "end_line": 65,
+          "signature": "function cook {"
+        },
+        {
+          "name": "repo",
+          "qualified_name": "repo",
+          "kind": "function",
+          "start_line": 66,
+          "end_line": 68,
+          "signature": "function repo {"
+        },
+        {
+          "name": "repo_builder",
+          "qualified_name": "repo_builder",
+          "kind": "function",
+          "start_line": 69,
+          "end_line": 71,
+          "signature": "function repo_builder {"
+        },
+        {
+          "name": "list_recipes",
+          "qualified_name": "list_recipes",
+          "kind": "function",
+          "start_line": 72,
+          "end_line": 74,
+          "signature": "function list_recipes {"
+        },
+        {
+          "name": "find_recipe",
+          "qualified_name": "find_recipe",
+          "kind": "function",
+          "start_line": 75,
+          "end_line": 77,
+          "signature": "function find_recipe {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.056881556Z"
+    },
+    "pkgar/pkgar-core/src/entry.rs": {
+      "relative_path": "pkgar/pkgar-core/src/entry.rs",
+      "language": "rust",
+      "size_bytes": 1225,
+      "line_count": 50,
+      "content_hash": "9a7568ac38f7a8f09b1dac81f81ce26f94ab03e3c6f6baba322aa19c4b873ea8",
+      "symbols": [
+        {
+          "name": "Entry",
+          "qualified_name": "Entry",
+          "kind": "struct",
+          "start_line": 9,
+          "end_line": 20,
+          "signature": "pub struct Entry {"
+        },
+        {
+          "name": "blake3",
+          "qualified_name": "impl Entry::blake3",
+          "kind": "method",
+          "start_line": 23,
+          "end_line": 25,
+          "signature": "pub fn blake3(&self) -> Hash {"
+        },
+        {
+          "name": "offset",
+          "qualified_name": "impl Entry::offset",
+          "kind": "method",
+          "start_line": 27,
+          "end_line": 29,
+          "signature": "pub fn offset(&self) -> u64 {"
+        },
+        {
+          "name": "size",
+          "qualified_name": "impl Entry::size",
+          "kind": "method",
+          "start_line": 31,
+          "end_line": 33,
+          "signature": "pub fn size(&self) -> u64 {"
+        },
+        {
+          "name": "mode",
+          "qualified_name": "impl Entry::mode",
+          "kind": "method",
+          "start_line": 35,
+          "end_line": 37,
+          "signature": "pub fn mode(&self) -> Result<Mode, Error> {"
+        },
+        {
+          "name": "path_bytes",
+          "qualified_name": "impl Entry::path_bytes",
+          "kind": "method",
+          "start_line": 40,
+          "end_line": 49,
+          "signature": "pub fn path_bytes(&self) -> &[u8] {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.057618873Z"
+    },
+    "pkgar/pkgar-keys/Cargo.toml": {
+      "relative_path": "pkgar/pkgar-keys/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 601,
+      "line_count": 22,
+      "content_hash": "5a35496569dcdd9b7f7d658c032c04ed934052d59c62064035508fd15df8ffff",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[package]"
+        },
+        {
+          "name": "dependencies",
+          "qualified_name": "[dependencies]",
+          "kind": "module",
+          "start_line": 11,
+          "end_line": 11,
+          "signature": "[dependencies]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.066916676Z"
+    },
+    "src/bin/cookbook_redoxer.rs": {
+      "relative_path": "src/bin/cookbook_redoxer.rs",
+      "language": "rust",
+      "size_bytes": 219,
+      "line_count": 10,
+      "content_hash": "bc9d5a185564abd3983fe48af9c5271fc996cc38eb15c944713319fd08c68316",
+      "symbols": [
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 3,
+          "end_line": 10,
+          "signature": "fn main() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.052779409Z"
+    },
+    "repo.sh": {
+      "relative_path": "repo.sh",
+      "language": "bash",
+      "size_bytes": 490,
+      "line_count": 27,
+      "content_hash": "e199d00387bdc454864cf95f00ca29d24830cdcafab9756f36725b12ce122ed2",
+      "symbols": [],
+      "last_scanned_at": "2026-12-03T06:56:41.057006223Z"
+    },
+    "pkgar/pkgar/fuzz/fuzz_targets/header.rs": {
+      "relative_path": "pkgar/pkgar/fuzz/fuzz_targets/header.rs",
+      "language": "rust",
+      "size_bytes": 878,
+      "line_count": 31,
+      "content_hash": "ddf6bf865ae7e2134e82648eddeec4a0e1bb4c697265555de46ccd191238bd79",
+      "symbols": [],
+      "last_scanned_at": "2026-12-03T06:56:41.064722532Z"
+    },
+    "src/cook/fetch.rs": {
+      "relative_path": "src/cook/fetch.rs",
+      "language": "rust",
+      "size_bytes": 16846,
+      "line_count": 482,
+      "content_hash": "27114db0678c409b8daae0368e9f1599f066adb31f3ed1af260754b8ad5a651a",
+      "symbols": [
+        {
+          "name": "get_blake3",
+          "qualified_name": "get_blake3",
+          "kind": "function",
+          "start_line": 14,
+          "end_line": 28,
+          "signature": "pub(crate) fn get_blake3(path: &PathBuf, show_progress: bool) -> Result<String, String> {"
+        },
+        {
+          "name": "fetch_offline",
+          "qualified_name": "fetch_offline",
+          "kind": "function",
+          "start_line": 30,
+          "end_line": 91,
+          "signature": "pub fn fetch_offline("
+        },
+        {
+          "name": "fetch",
+          "qualified_name": "fetch",
+          "kind": "function",
+          "start_line": 93,
+          "end_line": 318,
+          "signature": "pub fn fetch(recipe_dir: &Path, recipe: &Recipe, logger: &PtyOut) -> Result<PathBuf, String> {"
+        },
+        {
+          "name": "fetch_make_symlink",
+          "qualified_name": "fetch_make_symlink",
+          "kind": "function",
+          "start_line": 320,
+          "end_line": 341,
+          "signature": "pub(crate) fn fetch_make_symlink(source_dir: &PathBuf, same_as: &String) -> Result<(), String> {"
+        },
+        {
+          "name": "fetch_resolve_canon",
+          "qualified_name": "fetch_resolve_canon",
+          "kind": "function",
+          "start_line": 343,
+          "end_line": 367,
+          "signature": "pub(crate) fn fetch_resolve_canon("
+        },
+        {
+          "name": "fetch_extract_tar",
+          "qualified_name": "fetch_extract_tar",
+          "kind": "function",
+          "start_line": 369,
+          "end_line": 391,
+          "signature": "pub(crate) fn fetch_extract_tar("
+        },
+        {
+          "name": "fetch_cargo",
+          "qualified_name": "fetch_cargo",
+          "kind": "function",
+          "start_line": 393,
+          "end_line": 416,
+          "signature": "pub(crate) fn fetch_cargo("
+        },
+        {
+          "name": "fetch_is_patches_newer",
+          "qualified_name": "fetch_is_patches_newer",
+          "kind": "function",
+          "start_line": 418,
+          "end_line": 440,
+          "signature": "pub(crate) fn fetch_is_patches_newer("
+        },
+        {
+          "name": "fetch_apply_patches",
+          "qualified_name": "fetch_apply_patches",
+          "kind": "function",
+          "start_line": 442,
+          "end_line": 482,
+          "signature": "pub(crate) fn fetch_apply_patches("
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.043818802Z"
+    },
+    "src/bin/repo_builder.rs": {
+      "relative_path": "src/bin/repo_builder.rs",
+      "language": "rust",
+      "size_bytes": 6421,
+      "line_count": 188,
+      "content_hash": "d09595f2ee6d741dd7fa57fe38687ebeb4497d185e27a09f256b124fd2ab0e2c",
+      "symbols": [
+        {
+          "name": "is_newer",
+          "qualified_name": "is_newer",
+          "kind": "function",
+          "start_line": 12,
+          "end_line": 22,
+          "signature": "fn is_newer(src: &Path, dst: &Path) -> bool {"
+        },
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 24,
+          "end_line": 30,
+          "signature": "fn main() -> Result<(), Box<dyn std::error::Error>> {"
+        },
+        {
+          "name": "publish_packages",
+          "qualified_name": "publish_packages",
+          "kind": "function",
+          "start_line": 33,
+          "end_line": 188,
+          "signature": "fn publish_packages(recipe_list: Vec<String>, repo_dir: String) -> anyhow::Result<()> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.045140275Z"
+    },
+    "README.md": {
+      "relative_path": "README.md",
+      "language": "markdown",
+      "size_bytes": 6859,
+      "line_count": 146,
+      "content_hash": "e9f09217f6b124ebf1fa5dcd4e0f4358673e954400b892f140e81387c7700518",
+      "symbols": [
+        {
+          "name": "Cookbook",
+          "qualified_name": "Cookbook",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 2,
+          "signature": "# Cookbook"
+        },
+        {
+          "name": "Cookbook Config",
+          "qualified_name": "Cookbook Config",
+          "kind": "module",
+          "start_line": 25,
+          "end_line": 26,
+          "signature": "### Cookbook Config"
+        },
+        {
+          "name": "Recipe Categories",
+          "qualified_name": "Recipe Categories",
+          "kind": "module",
+          "start_line": 50,
+          "end_line": 51,
+          "signature": "### Recipe Categories"
+        },
+        {
+          "name": "Search Recipes",
+          "qualified_name": "Search Recipes",
+          "kind": "module",
+          "start_line": 77,
+          "end_line": 78,
+          "signature": "### Search Recipes"
+        },
+        {
+          "name": "Package Policy",
+          "qualified_name": "Package Policy",
+          "kind": "module",
+          "start_line": 81,
+          "end_line": 82,
+          "signature": "### Package Policy"
+        },
+        {
+          "name": "Naming",
+          "qualified_name": "Naming",
+          "kind": "module",
+          "start_line": 85,
+          "end_line": 86,
+          "signature": "#### Naming"
+        },
+        {
+          "name": "Cross-Compilation",
+          "qualified_name": "Cross-Compilation",
+          "kind": "module",
+          "start_line": 89,
+          "end_line": 90,
+          "signature": "#### Cross-Compilation"
+        },
+        {
+          "name": "Tarballs",
+          "qualified_name": "Tarballs",
+          "kind": "module",
+          "start_line": 94,
+          "end_line": 95,
+          "signature": "#### Tarballs"
+        },
+        {
+          "name": "ABI stability",
+          "qualified_name": "ABI stability",
+          "kind": "module",
+          "start_line": 98,
+          "end_line": 99,
+          "signature": "#### ABI stability"
+        },
+        {
+          "name": "Checksum",
+          "qualified_name": "Checksum",
+          "kind": "module",
+          "start_line": 102,
+          "end_line": 103,
+          "signature": "#### Checksum"
+        },
+        {
+          "name": "License",
+          "qualified_name": "License",
+          "kind": "module",
+          "start_line": 106,
+          "end_line": 107,
+          "signature": "#### License"
+        },
+        {
+          "name": "Testing Area",
+          "qualified_name": "Testing Area",
+          "kind": "module",
+          "start_line": 112,
+          "end_line": 113,
+          "signature": "### Testing Area"
+        },
+        {
+          "name": "Suggestions for TODOs",
+          "qualified_name": "Suggestions for TODOs",
+          "kind": "module",
+          "start_line": 122,
+          "end_line": 123,
+          "signature": "#### Suggestions for TODOs"
+        },
+        {
+          "name": "Repository Layout",
+          "qualified_name": "Repository Layout",
+          "kind": "module",
+          "start_line": 136,
+          "end_line": 137,
+          "signature": "### Repository Layout"
+        },
+        {
+          "name": "TODO",
+          "qualified_name": "TODO",
+          "kind": "module",
+          "start_line": 143,
+          "end_line": 144,
+          "signature": "### TODO"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.036580978Z"
+    },
+    "pkgar/README.md": {
+      "relative_path": "pkgar/README.md",
+      "language": "markdown",
+      "size_bytes": 357,
+      "line_count": 11,
+      "content_hash": "1f61b06b6619f3612c50d5378b402a25fc7b373aada0b07dcee2e42113703442",
+      "symbols": [
+        {
+          "name": "pkgar - Package Archive",
+          "qualified_name": "pkgar - Package Archive",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 2,
+          "signature": "# pkgar - Package Archive"
+        },
+        {
+          "name": "Project Layout",
+          "qualified_name": "Project Layout",
+          "kind": "module",
+          "start_line": 5,
+          "end_line": 6,
+          "signature": "## Project Layout"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.057246059Z"
+    },
+    "pkgar/pkgar-core/src/header.rs": {
+      "relative_path": "pkgar/pkgar-core/src/header.rs",
+      "language": "rust",
+      "size_bytes": 3587,
+      "line_count": 108,
+      "content_hash": "2b83705bbeff9cbef14b5a547d24e4b9b076fd7dd22c066888802c962856b50a",
+      "symbols": [
+        {
+          "name": "Header",
+          "qualified_name": "Header",
+          "kind": "struct",
+          "start_line": 12,
+          "end_line": 21,
+          "signature": "pub struct Header {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl Header::new",
+          "kind": "method",
+          "start_line": 25,
+          "end_line": 47,
+          "signature": "pub fn new<'a>(data: &'a [u8], public_key: &PublicKey) -> Result<&'a Header, Error> {"
+        },
+        {
+          "name": "new_unchecked",
+          "qualified_name": "impl Header::new_unchecked",
+          "kind": "method",
+          "start_line": 50,
+          "end_line": 52,
+          "signature": "pub unsafe fn new_unchecked(data: &[u8]) -> Result<&Header, Error> {"
+        },
+        {
+          "name": "count",
+          "qualified_name": "impl Header::count",
+          "kind": "method",
+          "start_line": 54,
+          "end_line": 56,
+          "signature": "pub fn count(&self) -> u64 {"
+        },
+        {
+          "name": "entries_size",
+          "qualified_name": "impl Header::entries_size",
+          "kind": "method",
+          "start_line": 59,
+          "end_line": 62,
+          "signature": "pub fn entries_size(&self) -> Result<u64, Error> {"
+        },
+        {
+          "name": "total_size",
+          "qualified_name": "impl Header::total_size",
+          "kind": "method",
+          "start_line": 65,
+          "end_line": 70,
+          "signature": "pub fn total_size(&self) -> Result<u64, Error> {"
+        },
+        {
+          "name": "entries",
+          "qualified_name": "impl Header::entries",
+          "kind": "method",
+          "start_line": 73,
+          "end_line": 91,
+          "signature": "pub fn entries<'a>(&self, data: &'a [u8]) -> Result<&'a [Entry], Error> {"
+        },
+        {
+          "name": "entries_unchecked",
+          "qualified_name": "impl Header::entries_unchecked",
+          "kind": "method",
+          "start_line": 94,
+          "end_line": 96,
+          "signature": "pub unsafe fn entries_unchecked(data: &[u8]) -> Result<&[Entry], Error> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.058226775Z"
+    },
+    "Cargo.toml": {
+      "relative_path": "Cargo.toml",
+      "language": "toml",
+      "size_bytes": 1389,
+      "line_count": 58,
+      "content_hash": "e35e809d5652389fa9ff7eed12b35a259c26332a7dfa2d07091bbf911605e6cb",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[package]"
+        },
+        {
+          "name": "bin",
+          "qualified_name": "[bin]",
+          "kind": "module",
+          "start_line": 10,
+          "end_line": 10,
+          "signature": "[[bin]]"
+        },
+        {
+          "name": "bin",
+          "qualified_name": "[bin]",
+          "kind": "module",
+          "start_line": 14,
+          "end_line": 14,
+          "signature": "[[bin]]"
+        },
+        {
+          "name": "lib",
+          "qualified_name": "[lib]",
+          "kind": "module",
+          "start_line": 18,
+          "end_line": 18,
+          "signature": "[lib]"
+        },
+        {
+          "name": "features",
+          "qualified_name": "[features]",
+          "kind": "module",
+          "start_line": 23,
+          "end_line": 23,
+          "signature": "[features]"
+        },
+        {
+          "name": "dependencies",
+          "qualified_name": "[dependencies]",
+          "kind": "module",
+          "start_line": 28,
+          "end_line": 28,
+          "signature": "[dependencies]"
+        },
+        {
+          "name": "dependencies.ratatui",
+          "qualified_name": "[dependencies.ratatui]",
+          "kind": "module",
+          "start_line": 51,
+          "end_line": 51,
+          "signature": "[dependencies.ratatui]"
+        },
+        {
+          "name": "dev-dependencies",
+          "qualified_name": "[dev-dependencies]",
+          "kind": "module",
+          "start_line": 57,
+          "end_line": 57,
+          "signature": "[dev-dependencies]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.056910051Z"
+    },
+    "pkgar/pkgar-keys/src/main.rs": {
+      "relative_path": "pkgar/pkgar-keys/src/main.rs",
+      "language": "rust",
+      "size_bytes": 3366,
+      "line_count": 97,
+      "content_hash": "dad980c204d43f9732d9844b2a34bad0d24542565376e90e6aec3a7002d92b71",
+      "symbols": [
+        {
+          "name": "cli",
+          "qualified_name": "cli",
+          "kind": "function",
+          "start_line": 13,
+          "end_line": 89,
+          "signature": "fn cli() -> Result<i32> {"
+        },
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 91,
+          "end_line": 97,
+          "signature": "fn main() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.066739767Z"
+    },
+    "src/cook/cook_build.rs": {
+      "relative_path": "src/cook/cook_build.rs",
+      "language": "rust",
+      "size_bytes": 18729,
+      "line_count": 530,
+      "content_hash": "0642c76a9b1bce336097863f206f0cd89985a21e4338828d963eb78d136053c8",
+      "symbols": [
+        {
+          "name": "auto_deps_from_dynamic_linking",
+          "qualified_name": "auto_deps_from_dynamic_linking",
+          "kind": "function",
+          "start_line": 24,
+          "end_line": 152,
+          "signature": "fn auto_deps_from_dynamic_linking("
+        },
+        {
+          "name": "auto_deps_from_static_package_deps",
+          "qualified_name": "auto_deps_from_static_package_deps",
+          "kind": "function",
+          "start_line": 154,
+          "end_line": 166,
+          "signature": "fn auto_deps_from_static_package_deps("
+        },
+        {
+          "name": "build",
+          "qualified_name": "build",
+          "kind": "function",
+          "start_line": 168,
+          "end_line": 385,
+          "signature": "pub fn build("
+        },
+        {
+          "name": "build_auto_deps",
+          "qualified_name": "build_auto_deps",
+          "kind": "function",
+          "start_line": 388,
+          "end_line": 420,
+          "signature": "fn build_auto_deps("
+        },
+        {
+          "name": "get_remote_url",
+          "qualified_name": "get_remote_url",
+          "kind": "function",
+          "start_line": 422,
+          "end_line": 430,
+          "signature": "fn get_remote_url(name: &PackageName, ext: &str) -> String {"
+        },
+        {
+          "name": "get_pubkey_url",
+          "qualified_name": "get_pubkey_url",
+          "kind": "function",
+          "start_line": 431,
+          "end_line": 433,
+          "signature": "fn get_pubkey_url() -> String {"
+        },
+        {
+          "name": "build_remote",
+          "qualified_name": "build_remote",
+          "kind": "function",
+          "start_line": 435,
+          "end_line": 501,
+          "signature": "pub fn build_remote("
+        },
+        {
+          "name": "tests",
+          "qualified_name": "tests",
+          "kind": "module",
+          "start_line": 504,
+          "end_line": 530,
+          "signature": "mod tests {"
+        },
+        {
+          "name": "file_system_loop_no_infinite_loop",
+          "qualified_name": "file_system_loop_no_infinite_loop",
+          "kind": "function",
+          "start_line": 510,
+          "end_line": 529,
+          "signature": "fn file_system_loop_no_infinite_loop() {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.040527587Z"
+    },
+    "pkgar/pkgar/src/ext.rs": {
+      "relative_path": "pkgar/pkgar/src/ext.rs",
+      "language": "rust",
+      "size_bytes": 3688,
+      "line_count": 122,
+      "content_hash": "7e1f079b1a16c76e93037f09251cded45a12382d3135698522fc8eaa3aad8a0e",
+      "symbols": [
+        {
+          "name": "EntryExt",
+          "qualified_name": "EntryExt",
+          "kind": "trait",
+          "start_line": 13,
+          "end_line": 17,
+          "signature": "pub trait EntryExt {"
+        },
+        {
+          "name": "check_path",
+          "qualified_name": "impl EntryExt for Entry::check_path",
+          "kind": "method",
+          "start_line": 22,
+          "end_line": 38,
+          "signature": "fn check_path(&self) -> Result<&Path, Error> {"
+        },
+        {
+          "name": "verify",
+          "qualified_name": "impl EntryExt for Entry::verify",
+          "kind": "method",
+          "start_line": 40,
+          "end_line": 51,
+          "signature": "fn verify(&self, blake3: Hash, size: u64) -> Result<(), Error> {"
+        },
+        {
+          "name": "PackageSrcExt",
+          "qualified_name": "PackageSrcExt",
+          "kind": "trait",
+          "start_line": 54,
+          "end_line": 70,
+          "signature": "pub trait PackageSrcExt"
+        },
+        {
+          "name": "entry_reader",
+          "qualified_name": "entry_reader",
+          "kind": "function",
+          "start_line": 63,
+          "end_line": 69,
+          "signature": "fn entry_reader(&mut self, entry: Entry) -> EntryReader<'_, Self> {"
+        },
+        {
+          "name": "EntryReader",
+          "qualified_name": "EntryReader",
+          "kind": "struct",
+          "start_line": 74,
+          "end_line": 81,
+          "signature": "pub struct EntryReader<'a, Src>"
+        },
+        {
+          "name": "read",
+          "qualified_name": "impl Read for EntryReader<'_, Src>::read",
+          "kind": "method",
+          "start_line": 88,
+          "end_line": 98,
+          "signature": "fn read(&mut self, buf: &mut [u8]) -> io::Result<usize> {"
+        },
+        {
+          "name": "copy_and_hash",
+          "qualified_name": "copy_and_hash",
+          "kind": "function",
+          "start_line": 104,
+          "end_line": 122,
+          "signature": "pub(crate) fn copy_and_hash<R: Read, W: Write>("
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.062840650Z"
+    },
+    "pkgar/pkgar/src/package/file.rs": {
+      "relative_path": "pkgar/pkgar/src/package/file.rs",
+      "language": "rust",
+      "size_bytes": 1684,
+      "line_count": 66,
+      "content_hash": "3870624d4743bb8b9648fb3bdc09ad4a34e52aaba4c9cf28b638a7f7455502d0",
+      "symbols": [
+        {
+          "name": "PackageFile",
+          "qualified_name": "PackageFile",
+          "kind": "struct",
+          "start_line": 12,
+          "end_line": 16,
+          "signature": "pub struct PackageFile {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl PackageFile::new",
+          "kind": "method",
+          "start_line": 19,
+          "end_line": 41,
+          "signature": "pub fn new(path: impl AsRef<Path>, public_key: &PublicKey) -> Result<PackageFile, Error> {"
+        },
+        {
+          "name": "Err",
+          "qualified_name": "impl PackageSrc for PackageFile::Err",
+          "kind": "type",
+          "start_line": 45,
+          "end_line": 45,
+          "signature": "type Err = Error;"
+        },
+        {
+          "name": "header",
+          "qualified_name": "impl PackageSrc for PackageFile::header",
+          "kind": "method",
+          "start_line": 47,
+          "end_line": 49,
+          "signature": "fn header(&self) -> Header {"
+        },
+        {
+          "name": "read_at",
+          "qualified_name": "impl PackageSrc for PackageFile::read_at",
+          "kind": "method",
+          "start_line": 51,
+          "end_line": 59,
+          "signature": "fn read_at(&mut self, offset: u64, buf: &mut [u8]) -> Result<usize, Self::Err> {"
+        },
+        {
+          "name": "path",
+          "qualified_name": "impl PackageSrcExt for PackageFile::path",
+          "kind": "method",
+          "start_line": 63,
+          "end_line": 65,
+          "signature": "fn path(&self) -> &Path {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.060551522Z"
+    },
+    "pkgar/pkgar-core/src/package.rs": {
+      "relative_path": "pkgar/pkgar-core/src/package.rs",
+      "language": "rust",
+      "size_bytes": 2966,
+      "line_count": 100,
+      "content_hash": "db34447b4ee5c9f8e6818dae4a04dd0c1d97864f2e00146d768ee8d61a4ead33",
+      "symbols": [
+        {
+          "name": "PackageSrc",
+          "qualified_name": "PackageSrc",
+          "kind": "trait",
+          "start_line": 10,
+          "end_line": 61,
+          "signature": "pub trait PackageSrc {"
+        },
+        {
+          "name": "read_header",
+          "qualified_name": "read_header",
+          "kind": "function",
+          "start_line": 21,
+          "end_line": 26,
+          "signature": "fn read_header(&mut self, public_key: &PublicKey) -> Result<Header, Self::Err> {"
+        },
+        {
+          "name": "read_entries",
+          "qualified_name": "read_entries",
+          "kind": "function",
+          "start_line": 28,
+          "end_line": 37,
+          "signature": "fn read_entries(&mut self) -> Result<Vec<Entry>, Self::Err> {"
+        },
+        {
+          "name": "read_entry",
+          "qualified_name": "read_entry",
+          "kind": "function",
+          "start_line": 40,
+          "end_line": 60,
+          "signature": "fn read_entry("
+        },
+        {
+          "name": "PackageBuf",
+          "qualified_name": "PackageBuf",
+          "kind": "struct",
+          "start_line": 64,
+          "end_line": 67,
+          "signature": "pub struct PackageBuf<'a> {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl PackageBuf<'a>::new",
+          "kind": "method",
+          "start_line": 70,
+          "end_line": 77,
+          "signature": "pub fn new(src: &'a [u8], public_key: &PublicKey) -> Result<PackageBuf<'a>, Error> {"
+        },
+        {
+          "name": "Err",
+          "qualified_name": "impl PackageSrc for PackageBuf<'_>::Err",
+          "kind": "type",
+          "start_line": 81,
+          "end_line": 81,
+          "signature": "type Err = Error;"
+        },
+        {
+          "name": "header",
+          "qualified_name": "impl PackageSrc for PackageBuf<'_>::header",
+          "kind": "method",
+          "start_line": 83,
+          "end_line": 85,
+          "signature": "fn header(&self) -> Header {"
+        },
+        {
+          "name": "read_at",
+          "qualified_name": "impl PackageSrc for PackageBuf<'_>::read_at",
+          "kind": "method",
+          "start_line": 87,
+          "end_line": 99,
+          "signature": "fn read_at(&mut self, offset: u64, buf: &mut [u8]) -> Result<usize, Error> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.058623335Z"
+    },
+    "pkgar/pkgar-keys/README.md": {
+      "relative_path": "pkgar/pkgar-keys/README.md",
+      "language": "markdown",
+      "size_bytes": 215,
+      "line_count": 7,
+      "content_hash": "4e75b1e4024f2ff0cc6650d502b28fc0115abd4cbd3d5f44fbb609d8cf58ac9e",
+      "symbols": [
+        {
+          "name": "`pkgar-keys`",
+          "qualified_name": "`pkgar-keys`",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 2,
+          "signature": "# `pkgar-keys`"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.064831764Z"
+    },
+    "pkgar/pkgar-keys/src/lib.rs": {
+      "relative_path": "pkgar/pkgar-keys/src/lib.rs",
+      "language": "rust",
+      "size_bytes": 12964,
+      "line_count": 403,
+      "content_hash": "91ce5bdf204cd6d2adb7f87d6b952a70a16dc7f5e197a81b3c023164fe83922d",
+      "symbols": [
+        {
+          "name": "error",
+          "qualified_name": "error",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "mod error;"
+        },
+        {
+          "name": "Salt",
+          "qualified_name": "Salt",
+          "kind": "type",
+          "start_line": 27,
+          "end_line": 27,
+          "signature": "type Salt = [u8; 32];"
+        },
+        {
+          "name": "ser",
+          "qualified_name": "ser",
+          "kind": "module",
+          "start_line": 54,
+          "end_line": 76,
+          "signature": "mod ser {"
+        },
+        {
+          "name": "to_salt",
+          "qualified_name": "to_salt",
+          "kind": "function",
+          "start_line": 62,
+          "end_line": 65,
+          "signature": "pub(crate) fn to_salt<'d, D: Deserializer<'d>>(deser: D) -> Result<Salt, D::Error> {"
+        },
+        {
+          "name": "to_nonce",
+          "qualified_name": "to_nonce",
+          "kind": "function",
+          "start_line": 67,
+          "end_line": 70,
+          "signature": "pub(crate) fn to_nonce<'d, D: Deserializer<'d>>(deser: D) -> Result<Nonce, D::Error> {"
+        },
+        {
+          "name": "to_pubkey",
+          "qualified_name": "to_pubkey",
+          "kind": "function",
+          "start_line": 72,
+          "end_line": 75,
+          "signature": "pub(crate) fn to_pubkey<'d, D: Deserializer<'d>>(deser: D) -> Result<PublicKey, D::Error> {"
+        },
+        {
+          "name": "PublicKeyFile",
+          "qualified_name": "PublicKeyFile",
+          "kind": "struct",
+          "start_line": 81,
+          "end_line": 84,
+          "signature": "pub struct PublicKeyFile {"
+        },
+        {
+          "name": "open",
+          "qualified_name": "impl PublicKeyFile::open",
+          "kind": "method",
+          "start_line": 88,
+          "end_line": 91,
+          "signature": "pub fn open(file: impl AsRef<Path>) -> Result<PublicKeyFile, Error> {"
+        },
+        {
+          "name": "write",
+          "qualified_name": "impl PublicKeyFile::write",
+          "kind": "method",
+          "start_line": 94,
+          "end_line": 97,
+          "signature": "pub fn write(&self, mut w: impl Write) -> Result<(), Error> {"
+        },
+        {
+          "name": "save",
+          "qualified_name": "impl PublicKeyFile::save",
+          "kind": "method",
+          "start_line": 100,
+          "end_line": 102,
+          "signature": "pub fn save(&self, file: impl AsRef<Path>) -> Result<(), Error> {"
+        },
+        {
+          "name": "SKey",
+          "qualified_name": "SKey",
+          "kind": "enum",
+          "start_line": 105,
+          "end_line": 108,
+          "signature": "enum SKey {"
+        },
+        {
+          "name": "encrypt",
+          "qualified_name": "impl SKey::encrypt",
+          "kind": "method",
+          "start_line": 111,
+          "end_line": 121,
+          "signature": "fn encrypt(&mut self, passwd: Passwd, salt: Salt, nonce: Nonce) -> Result<(), Error> {"
+        },
+        {
+          "name": "decrypt",
+          "qualified_name": "impl SKey::decrypt",
+          "kind": "method",
+          "start_line": 123,
+          "end_line": 142,
+          "signature": "fn decrypt(&mut self, passwd: Passwd, salt: Salt, nonce: Nonce) -> Result<(), Error> {"
+        },
+        {
+          "name": "as_ref",
+          "qualified_name": "impl AsRef<[u8]> for SKey::as_ref",
+          "kind": "method",
+          "start_line": 146,
+          "end_line": 151,
+          "signature": "fn as_ref(&self) -> &[u8] {"
+        },
+        {
+          "name": "Error",
+          "qualified_name": "impl FromHex for SKey::Error",
+          "kind": "type",
+          "start_line": 155,
+          "end_line": 155,
+          "signature": "type Error = hex::FromHexError;"
+        },
+        {
+          "name": "from_hex",
+          "qualified_name": "impl FromHex for SKey::from_hex",
+          "kind": "method",
+          "start_line": 157,
+          "end_line": 170,
+          "signature": "fn from_hex<T: AsRef<[u8]>>(buf: T) -> Result<SKey, hex::FromHexError> {"
+        },
+        {
+          "name": "SecretKeyFile",
+          "qualified_name": "SecretKeyFile",
+          "kind": "struct",
+          "start_line": 177,
+          "end_line": 184,
+          "signature": "pub struct SecretKeyFile {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl SecretKeyFile::new",
+          "kind": "method",
+          "start_line": 189,
+          "end_line": 200,
+          "signature": "pub fn new() -> (PublicKeyFile, SecretKeyFile) {"
+        },
+        {
+          "name": "open",
+          "qualified_name": "impl SecretKeyFile::open",
+          "kind": "method",
+          "start_line": 203,
+          "end_line": 206,
+          "signature": "pub fn open(file: impl AsRef<Path>) -> Result<SecretKeyFile, Error> {"
+        },
+        {
+          "name": "write",
+          "qualified_name": "impl SecretKeyFile::write",
+          "kind": "method",
+          "start_line": 209,
+          "end_line": 212,
+          "signature": "pub fn write(&self, mut w: impl Write) -> Result<(), Error> {"
+        },
+        {
+          "name": "save",
+          "qualified_name": "impl SecretKeyFile::save",
+          "kind": "method",
+          "start_line": 218,
+          "end_line": 227,
+          "signature": "pub fn save(&self, file: impl AsRef<Path>) -> Result<(), Error> {"
+        },
+        {
+          "name": "encrypt",
+          "qualified_name": "impl SecretKeyFile::encrypt",
+          "kind": "method",
+          "start_line": 231,
+          "end_line": 233,
+          "signature": "pub fn encrypt(&mut self, passwd: Passwd) -> Result<(), Error> {"
+        },
+        {
+          "name": "decrypt",
+          "qualified_name": "impl SecretKeyFile::decrypt",
+          "kind": "method",
+          "start_line": 237,
+          "end_line": 239,
+          "signature": "pub fn decrypt(&mut self, passwd: Passwd) -> Result<(), Error> {"
+        },
+        {
+          "name": "is_encrypted",
+          "qualified_name": "impl SecretKeyFile::is_encrypted",
+          "kind": "method",
+          "start_line": 242,
+          "end_line": 247,
+          "signature": "pub fn is_encrypted(&self) -> bool {"
+        },
+        {
+          "name": "secret_key",
+          "qualified_name": "impl SecretKeyFile::secret_key",
+          "kind": "method",
+          "start_line": 250,
+          "end_line": 255,
+          "signature": "pub fn secret_key(&self) -> Option<SecretKey> {"
+        },
+        {
+          "name": "public_key",
+          "qualified_name": "impl SecretKeyFile::public_key",
+          "kind": "method",
+          "start_line": 258,
+          "end_line": 265,
+          "signature": "pub fn public_key(&self) -> Option<PublicKey> {"
+        },
+        {
+          "name": "public_key_file",
+          "qualified_name": "impl SecretKeyFile::public_key_file",
+          "kind": "method",
+          "start_line": 268,
+          "end_line": 272,
+          "signature": "pub fn public_key_file(&self) -> Option<PublicKeyFile> {"
+        },
+        {
+          "name": "Passwd",
+          "qualified_name": "Passwd",
+          "kind": "struct",
+          "start_line": 276,
+          "end_line": 278,
+          "signature": "pub struct Passwd {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl Passwd::new",
+          "kind": "method",
+          "start_line": 282,
+          "end_line": 290,
+          "signature": "pub fn new(passwd: &mut String) -> Passwd {"
+        },
+        {
+          "name": "prompt",
+          "qualified_name": "impl Passwd::prompt",
+          "kind": "method",
+          "start_line": 293,
+          "end_line": 311,
+          "signature": "pub fn prompt(prompt: impl AsRef<str>) -> Result<Passwd, Error> {"
+        },
+        {
+          "name": "prompt_new",
+          "qualified_name": "impl Passwd::prompt_new",
+          "kind": "method",
+          "start_line": 315,
+          "end_line": 325,
+          "signature": "pub fn prompt_new() -> Result<Passwd, Error> {"
+        },
+        {
+          "name": "gen_key",
+          "qualified_name": "impl Passwd::gen_key",
+          "kind": "method",
+          "start_line": 328,
+          "end_line": 344,
+          "signature": "fn gen_key(&self, salt: Salt) -> Option<Key> {"
+        },
+        {
+          "name": "eq",
+          "qualified_name": "impl PartialEq for Passwd::eq",
+          "kind": "method",
+          "start_line": 348,
+          "end_line": 350,
+          "signature": "fn eq(&self, other: &Passwd) -> bool {"
+        },
+        {
+          "name": "gen_keypair",
+          "qualified_name": "gen_keypair",
+          "kind": "function",
+          "start_line": 358,
+          "end_line": 377,
+          "signature": "pub fn gen_keypair("
+        },
+        {
+          "name": "prompt_skey",
+          "qualified_name": "prompt_skey",
+          "kind": "function",
+          "start_line": 379,
+          "end_line": 387,
+          "signature": "fn prompt_skey(skey_path: &Path, prompt: impl AsRef<str>) -> Result<SecretKeyFile, Error> {"
+        },
+        {
+          "name": "get_skey",
+          "qualified_name": "get_skey",
+          "kind": "function",
+          "start_line": 390,
+          "end_line": 392,
+          "signature": "pub fn get_skey(skey_path: &Path) -> Result<SecretKeyFile, Error> {"
+        },
+        {
+          "name": "re_encrypt",
+          "qualified_name": "re_encrypt",
+          "kind": "function",
+          "start_line": 396,
+          "end_line": 403,
+          "signature": "pub fn re_encrypt(skey_path: &Path) -> Result<(), Error> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.066332521Z"
+    },
+    "src/progress_bar.rs": {
+      "relative_path": "src/progress_bar.rs",
+      "language": "rust",
+      "size_bytes": 613,
+      "line_count": 22,
+      "content_hash": "8dfec51090b1d02dbe9affa9b85d1b4372c84c3a2f42622cb749e9c74e306672",
+      "symbols": [
+        {
+          "name": "ProgressBarRead",
+          "qualified_name": "ProgressBarRead",
+          "kind": "struct",
+          "start_line": 5,
+          "end_line": 8,
+          "signature": "pub struct ProgressBarRead<'p, 'r, P: Write + 'p, R: Read + 'r> {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl ProgressBarRead<'p, 'r, P, R>::new",
+          "kind": "method",
+          "start_line": 11,
+          "end_line": 13,
+          "signature": "pub fn new(pb: &'p mut ProgressBar<P>, r: &'r mut R) -> ProgressBarRead<'p, 'r, P, R> {"
+        },
+        {
+          "name": "read",
+          "qualified_name": "impl Read for ProgressBarRead<'p, 'r, P, R>::read",
+          "kind": "method",
+          "start_line": 17,
+          "end_line": 21,
+          "signature": "fn read(&mut self, buf: &mut [u8]) -> Result<usize> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.054371588Z"
+    },
+    "pkgar/pkgar-core/Cargo.toml": {
+      "relative_path": "pkgar/pkgar-core/Cargo.toml",
+      "language": "toml",
+      "size_bytes": 479,
+      "line_count": 14,
+      "content_hash": "3f3942a3a1d070e19cd9223c5ef8e5fc9ef6ff3ef7a7cf5681af526191fae499",
+      "symbols": [
+        {
+          "name": "package",
+          "qualified_name": "[package]",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "[package]"
+        },
+        {
+          "name": "dependencies",
+          "qualified_name": "[dependencies]",
+          "kind": "module",
+          "start_line": 10,
+          "end_line": 10,
+          "signature": "[dependencies]"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.058871482Z"
+    },
+    ".idea/modules.xml": {
+      "relative_path": ".idea/modules.xml",
+      "language": "xml",
+      "size_bytes": 268,
+      "line_count": 8,
+      "content_hash": "0a5896f82011d5f853a69436c0cc1f7d721cf76f62579bc8e6ea4e3b13e386ba",
+      "symbols": [],
+      "last_scanned_at": "2026-12-03T06:56:41.036664089Z"
+    },
+    "src/bin/repo.rs": {
+      "relative_path": "src/bin/repo.rs",
+      "language": "rust",
+      "size_bytes": 62394,
+      "line_count": 1734,
+      "content_hash": "6692b0441eb2f776789cc21a1a8a46d1417cb50daaa215a8b549d5c98c4672d8",
+      "symbols": [
+        {
+          "name": "REPO_HELP_STR",
+          "qualified_name": "REPO_HELP_STR",
+          "kind": "constant",
+          "start_line": 41,
+          "end_line": 71,
+          "signature": "const REPO_HELP_STR: &str = r#\""
+        },
+        {
+          "name": "CliConfig",
+          "qualified_name": "CliConfig",
+          "kind": "struct",
+          "start_line": 74,
+          "end_line": 84,
+          "signature": "struct CliConfig {"
+        },
+        {
+          "name": "CliCommand",
+          "qualified_name": "CliCommand",
+          "kind": "enum",
+          "start_line": 87,
+          "end_line": 95,
+          "signature": "enum CliCommand {"
+        },
+        {
+          "name": "is_informational",
+          "qualified_name": "impl CliCommand::is_informational",
+          "kind": "method",
+          "start_line": 98,
+          "end_line": 100,
+          "signature": "pub fn is_informational(&self) -> bool {"
+        },
+        {
+          "name": "is_building",
+          "qualified_name": "impl CliCommand::is_building",
+          "kind": "method",
+          "start_line": 101,
+          "end_line": 103,
+          "signature": "pub fn is_building(&self) -> bool {"
+        },
+        {
+          "name": "is_pushing",
+          "qualified_name": "impl CliCommand::is_pushing",
+          "kind": "method",
+          "start_line": 104,
+          "end_line": 106,
+          "signature": "pub fn is_pushing(&self) -> bool {"
+        },
+        {
+          "name": "is_cleaning",
+          "qualified_name": "impl CliCommand::is_cleaning",
+          "kind": "method",
+          "start_line": 107,
+          "end_line": 109,
+          "signature": "pub fn is_cleaning(&self) -> bool {"
+        },
+        {
+          "name": "Err",
+          "qualified_name": "impl FromStr for CliCommand::Err",
+          "kind": "type",
+          "start_line": 113,
+          "end_line": 113,
+          "signature": "type Err = anyhow::Error;"
+        },
+        {
+          "name": "from_str",
+          "qualified_name": "impl FromStr for CliCommand::from_str",
+          "kind": "method",
+          "start_line": 115,
+          "end_line": 126,
+          "signature": "fn from_str(s: &str) -> Result<Self, Self::Err> {"
+        },
+        {
+          "name": "to_string",
+          "qualified_name": "impl ToString for CliCommand::to_string",
+          "kind": "method",
+          "start_line": 130,
+          "end_line": 140,
+          "signature": "fn to_string(&self) -> String {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl CliConfig::new",
+          "kind": "method",
+          "start_line": 144,
+          "end_line": 167,
+          "signature": "fn new() -> Result<Self, std::io::Error> {"
+        },
+        {
+          "name": "main",
+          "qualified_name": "main",
+          "kind": "function",
+          "start_line": 170,
+          "end_line": 176,
+          "signature": "fn main() {"
+        },
+        {
+          "name": "main_inner",
+          "qualified_name": "main_inner",
+          "kind": "function",
+          "start_line": 178,
+          "end_line": 235,
+          "signature": "fn main_inner() -> anyhow::Result<()> {"
+        },
+        {
+          "name": "print_failed",
+          "qualified_name": "print_failed",
+          "kind": "function",
+          "start_line": 237,
+          "end_line": 247,
+          "signature": "fn print_failed(command: &CliCommand, recipe: &PackageName) {"
+        },
+        {
+          "name": "print_success",
+          "qualified_name": "print_success",
+          "kind": "function",
+          "start_line": 249,
+          "end_line": 270,
+          "signature": "fn print_success(command: &CliCommand, recipe: Option<&PackageName>) {"
+        },
+        {
+          "name": "repo_inner",
+          "qualified_name": "repo_inner",
+          "kind": "function",
+          "start_line": 272,
+          "end_line": 326,
+          "signature": "fn repo_inner("
+        },
+        {
+          "name": "publish_packages",
+          "qualified_name": "publish_packages",
+          "kind": "function",
+          "start_line": 328,
+          "end_line": 342,
+          "signature": "fn publish_packages(recipe_names: &Vec<CookRecipe>, repo_path: &PathBuf) -> anyhow::Result<()> {"
+        },
+        {
+          "name": "parse_args",
+          "qualified_name": "parse_args",
+          "kind": "function",
+          "start_line": 344,
+          "end_line": 532,
+          "signature": "fn parse_args(args: Vec<String>) -> anyhow::Result<(CliConfig, CliCommand, Vec<CookRecipe>)> {"
+        },
+        {
+          "name": "handle_fetch",
+          "qualified_name": "handle_fetch",
+          "kind": "function",
+          "start_line": 534,
+          "end_line": 547,
+          "signature": "fn handle_fetch("
+        },
+        {
+          "name": "handle_cook",
+          "qualified_name": "handle_cook",
+          "kind": "function",
+          "start_line": 549,
+          "end_line": 581,
+          "signature": "fn handle_cook("
+        },
+        {
+          "name": "handle_clean",
+          "qualified_name": "handle_clean",
+          "kind": "function",
+          "start_line": 583,
+          "end_line": 598,
+          "signature": "fn handle_clean("
+        },
+        {
+          "name": "PUSH_SYSROOT_DIR",
+          "qualified_name": "PUSH_SYSROOT_DIR",
+          "kind": "static",
+          "start_line": 600,
+          "end_line": 600,
+          "signature": "static PUSH_SYSROOT_DIR: OnceLock<PathBuf> = OnceLock::new();"
+        },
+        {
+          "name": "handle_push",
+          "qualified_name": "handle_push",
+          "kind": "function",
+          "start_line": 601,
+          "end_line": 697,
+          "signature": "fn handle_push(recipes: &Vec<CookRecipe>, config: &CliConfig) -> anyhow::Result<()> {"
+        },
+        {
+          "name": "handle_tree",
+          "qualified_name": "handle_tree",
+          "kind": "function",
+          "start_line": 699,
+          "end_line": 730,
+          "signature": "fn handle_tree(recipes: &Vec<CookRecipe>, _config: &CliConfig) -> anyhow::Result<()> {"
+        },
+        {
+          "name": "RecipeStatus",
+          "qualified_name": "RecipeStatus",
+          "kind": "enum",
+          "start_line": 737,
+          "end_line": 744,
+          "signature": "enum RecipeStatus {"
+        },
+        {
+          "name": "StatusUpdate",
+          "qualified_name": "StatusUpdate",
+          "kind": "enum",
+          "start_line": 747,
+          "end_line": 758,
+          "signature": "enum StatusUpdate {"
+        },
+        {
+          "name": "JobType",
+          "qualified_name": "JobType",
+          "kind": "enum",
+          "start_line": 761,
+          "end_line": 764,
+          "signature": "enum JobType {"
+        },
+        {
+          "name": "to_string",
+          "qualified_name": "impl ToString for JobType::to_string",
+          "kind": "method",
+          "start_line": 767,
+          "end_line": 773,
+          "signature": "fn to_string(&self) -> String {"
+        },
+        {
+          "name": "TuiApp",
+          "qualified_name": "TuiApp",
+          "kind": "struct",
+          "start_line": 776,
+          "end_line": 800,
+          "signature": "struct TuiApp {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl TuiApp::new",
+          "kind": "method",
+          "start_line": 803,
+          "end_line": 833,
+          "signature": "fn new(recipes: Vec<CookRecipe>) -> Self {"
+        },
+        {
+          "name": "get_active_name",
+          "qualified_name": "impl TuiApp::get_active_name",
+          "kind": "method",
+          "start_line": 835,
+          "end_line": 841,
+          "signature": "pub fn get_active_name(&self) -> Option<PackageName> {"
+        },
+        {
+          "name": "get_active_log",
+          "qualified_name": "impl TuiApp::get_active_log",
+          "kind": "method",
+          "start_line": 843,
+          "end_line": 858,
+          "signature": "pub fn get_active_log("
+        },
+        {
+          "name": "get_recipe_log",
+          "qualified_name": "impl TuiApp::get_recipe_log",
+          "kind": "method",
+          "start_line": 860,
+          "end_line": 871,
+          "signature": "pub fn get_recipe_log("
+        },
+        {
+          "name": "write_log",
+          "qualified_name": "impl TuiApp::write_log",
+          "kind": "method",
+          "start_line": 873,
+          "end_line": 882,
+          "signature": "pub fn write_log(&self, recipe_name: &PackageName, log_path: &PathBuf) -> anyhow::Result<()> {"
+        },
+        {
+          "name": "update_status",
+          "qualified_name": "impl TuiApp::update_status",
+          "kind": "method",
+          "start_line": 885,
+          "end_line": 973,
+          "signature": "fn update_status(&mut self, update: StatusUpdate) {"
+        },
+        {
+          "name": "run_tui_cook",
+          "qualified_name": "run_tui_cook",
+          "kind": "function",
+          "start_line": 976,
+          "end_line": 1453,
+          "signature": "fn run_tui_cook("
+        },
+        {
+          "name": "TICK_RATE",
+          "qualified_name": "TICK_RATE",
+          "kind": "constant",
+          "start_line": 985,
+          "end_line": 985,
+          "signature": "const TICK_RATE: Duration = Duration::from_millis(100);"
+        },
+        {
+          "name": "join_logs",
+          "qualified_name": "join_logs",
+          "kind": "function",
+          "start_line": 1455,
+          "end_line": 1462,
+          "signature": "fn join_logs(log: &Vec<String>, line: Option<Cow<'_, str>>) -> String {"
+        },
+        {
+          "name": "handle_cr",
+          "qualified_name": "handle_cr",
+          "kind": "function",
+          "start_line": 1464,
+          "end_line": 1467,
+          "signature": "fn handle_cr<'a>(buffer: &'a Cow<'_, str>) -> &'a str {"
+        },
+        {
+          "name": "handle_main_event",
+          "qualified_name": "handle_main_event",
+          "kind": "function",
+          "start_line": 1469,
+          "end_line": 1549,
+          "signature": "fn handle_main_event(app: &mut TuiApp, event: &Event) {"
+        },
+        {
+          "name": "kill_everything",
+          "qualified_name": "kill_everything",
+          "kind": "function",
+          "start_line": 1551,
+          "end_line": 1558,
+          "signature": "fn kill_everything() {"
+        },
+        {
+          "name": "handle_prompt_input",
+          "qualified_name": "handle_prompt_input",
+          "kind": "function",
+          "start_line": 1560,
+          "end_line": 1583,
+          "signature": "fn handle_prompt_input<'a>("
+        },
+        {
+          "name": "draw_prompt",
+          "qualified_name": "draw_prompt",
+          "kind": "function",
+          "start_line": 1585,
+          "end_line": 1657,
+          "signature": "fn draw_prompt(f: &mut ratatui::Frame, prompt: &FailurePrompt, is_nonstop: bool) {"
+        },
+        {
+          "name": "spawn_log_reader",
+          "qualified_name": "spawn_log_reader",
+          "kind": "function",
+          "start_line": 1659,
+          "end_line": 1683,
+          "signature": "fn spawn_log_reader<R>("
+        },
+        {
+          "name": "setup_logger",
+          "qualified_name": "setup_logger",
+          "kind": "function",
+          "start_line": 1685,
+          "end_line": 1694,
+          "signature": "fn setup_logger("
+        },
+        {
+          "name": "PromptOption",
+          "qualified_name": "PromptOption",
+          "kind": "enum",
+          "start_line": 1698,
+          "end_line": 1702,
+          "signature": "enum PromptOption {"
+        },
+        {
+          "name": "FailurePrompt",
+          "qualified_name": "FailurePrompt",
+          "kind": "struct",
+          "start_line": 1704,
+          "end_line": 1708,
+          "signature": "struct FailurePrompt {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl FailurePrompt::new",
+          "kind": "method",
+          "start_line": 1711,
+          "end_line": 1717,
+          "signature": "fn new(recipe: CookRecipe, error: String) -> Self {"
+        },
+        {
+          "name": "next",
+          "qualified_name": "impl FailurePrompt::next",
+          "kind": "method",
+          "start_line": 1719,
+          "end_line": 1725,
+          "signature": "fn next(&mut self) {"
+        },
+        {
+          "name": "prev",
+          "qualified_name": "impl FailurePrompt::prev",
+          "kind": "method",
+          "start_line": 1727,
+          "end_line": 1733,
+          "signature": "fn prev(&mut self) {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.051799881Z"
+    },
+    "pkgar/pkgar/tests/transaction.rs": {
+      "relative_path": "pkgar/pkgar/tests/transaction.rs",
+      "language": "rust",
+      "size_bytes": 2308,
+      "line_count": 80,
+      "content_hash": "7d72cab77be65825109c84f3dd73c563f29c13e9287633703418a071e780f4b7",
+      "symbols": [
+        {
+          "name": "TestDir",
+          "qualified_name": "TestDir",
+          "kind": "struct",
+          "start_line": 10,
+          "end_line": 12,
+          "signature": "struct TestDir {"
+        },
+        {
+          "name": "new",
+          "qualified_name": "impl TestDir::new",
+          "kind": "method",
+          "start_line": 15,
+          "end_line": 19,
+          "signature": "fn new() -> io::Result<TestDir> {"
+        },
+        {
+          "name": "dir",
+          "qualified_name": "impl TestDir::dir",
+          "kind": "method",
+          "start_line": 21,
+          "end_line": 23,
+          "signature": "fn dir(&self, path: impl AsRef<Path>) -> PathBuf {"
+        },
+        {
+          "name": "file",
+          "qualified_name": "impl TestDir::file",
+          "kind": "method",
+          "start_line": 25,
+          "end_line": 27,
+          "signature": "fn file(&self, path: impl AsRef<Path>) -> PathBuf {"
+        },
+        {
+          "name": "MANIFEST_DIR",
+          "qualified_name": "MANIFEST_DIR",
+          "kind": "constant",
+          "start_line": 30,
+          "end_line": 30,
+          "signature": "const MANIFEST_DIR: &'static str = env!(\"CARGO_MANIFEST_DIR\");"
+        },
+        {
+          "name": "build_install_update_remove",
+          "qualified_name": "build_install_update_remove",
+          "kind": "function",
+          "start_line": 33,
+          "end_line": 80,
+          "signature": "fn build_install_update_remove() -> Result<(), Box<dyn Error>> {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.060291502Z"
+    },
+    "pkgar/pkgar/src/lib.rs": {
+      "relative_path": "pkgar/pkgar/src/lib.rs",
+      "language": "rust",
+      "size_bytes": 1159,
+      "line_count": 44,
+      "content_hash": "9656ab24e34ba7ffce966fff6d536f4bfae95b2eeda661bcd45cf66acf3ec4bc",
+      "symbols": [
+        {
+          "name": "bin",
+          "qualified_name": "bin",
+          "kind": "module",
+          "start_line": 1,
+          "end_line": 1,
+          "signature": "mod bin;"
+        },
+        {
+          "name": "ext",
+          "qualified_name": "ext",
+          "kind": "module",
+          "start_line": 2,
+          "end_line": 2,
+          "signature": "pub mod ext;"
+        },
+        {
+          "name": "package",
+          "qualified_name": "package",
+          "kind": "module",
+          "start_line": 3,
+          "end_line": 3,
+          "signature": "mod package;"
+        },
+        {
+          "name": "transaction",
+          "qualified_name": "transaction",
+          "kind": "module",
+          "start_line": 4,
+          "end_line": 4,
+          "signature": "mod transaction;"
+        },
+        {
+          "name": "READ_WRITE_HASH_BUF_SIZE",
+          "qualified_name": "READ_WRITE_HASH_BUF_SIZE",
+          "kind": "constant",
+          "start_line": 15,
+          "end_line": 15,
+          "signature": "const READ_WRITE_HASH_BUF_SIZE: usize = 4 * 1024 * 1024;"
+        },
+        {
+          "name": "Error",
+          "qualified_name": "Error",
+          "kind": "enum",
+          "start_line": 18,
+          "end_line": 44,
+          "signature": "pub enum Error {"
+        }
+      ],
+      "last_scanned_at": "2026-12-03T06:56:41.061102433Z"
+    }
+  },
+  "total_symbols": 420,
+  "last_updated": "2026-12-03T06:56:41.066974854Z"
+}
